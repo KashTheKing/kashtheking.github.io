@@ -314,6 +314,17 @@
   @media (max-width: 720px) { .me img { height: 22vh; } }
   /* phones: stretch the ring's bottom arc down so labels don't overlap */
   @media (max-width: 720px) { .group--ring { --ring-ry: 60vw; } .group--ring .group__items { height: 110vw; } .group--ring .obj { top: 26%; } .group--cross:not(.group--circle) { --cross-ry: 42vw; --cross-rx: 28vw; } .group--cross:not(.group--circle) .group__items { height: 110vw; } }
+  /* Best Events invite: its own bubble in the bottom corner, label always showing so people know to join */
+  .be-bubble { position: fixed; right: 28px; bottom: 28px; z-index: 5; width: clamp(76px, 14vmin, 124px); aspect-ratio: 1; display: grid; place-items: center; --tint: #CFD8DC; text-decoration: none; animation: be-float 3.2s ease-in-out infinite; transition: scale 160ms ease-out, opacity 300ms, visibility 0s; }
+  .be-bubble img { width: 66%; height: 66%; border-radius: 28%; filter: drop-shadow(0 6px 8px rgba(0,0,0,.45)); }
+  .be-bubble span { position: absolute; right: 0; bottom: calc(100% + 12px); padding: 8px 14px; border-radius: 14px; background: #fff; color: #111; font-weight: 700; font-size: .95rem; white-space: nowrap; filter: drop-shadow(0 6px 10px rgba(0,0,0,.35)); }
+  .be-bubble span::after { content: ""; position: absolute; right: 30px; top: calc(100% - 1px); border: 8px solid transparent; border-top-color: #fff; border-bottom: 0; }
+  .be-bubble:hover, .be-bubble:focus-visible { scale: 1.1; }
+  .be-bubble:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+  .is-focused .be-bubble { opacity: 0; visibility: hidden; transition: opacity 300ms, visibility 0s 300ms; }
+  @keyframes be-float { 50% { translate: 0 -8px; } }
+  @media (max-width: 720px) { .be-bubble { right: 14px; bottom: 14px; width: 68px; } .be-bubble span { font-size: .8rem; padding: 6px 10px; } .be-bubble span::after { right: 24px; } }
+  @media (prefers-reduced-motion: reduce) { .be-bubble { animation: none; } }
 </style>
 </head>
 <body>
@@ -331,6 +342,8 @@
     <img src="assets/avatar.png" alt="" width="520" height="1000">
   </button>
   <div class="spot" aria-hidden="true"></div>
+
+  <a class="be-bubble glass" href="https://best-events.github.io/" target="_blank" rel="noopener"><span>Join Best Events</span><img src="assets/icons/best-events.png" alt="" width="512" height="512"></a>
 
   <div id="bubbles"></div>
   <div class="confirm" id="confirm" hidden role="dialog" aria-modal="true" aria-labelledby="confirm-title">
