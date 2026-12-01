@@ -68,5 +68,5 @@
     "robux_product_id": "EXP-8479828162023391799"
   },
   "sales_paused": true,
-  "newsletter_endpoint": "https://ingest.kashtheking.com/newsletter/subscribe"
+  "newsletter_endpoint": "https://panel.kashtheking.com/newsletter/subscribe"
 }
