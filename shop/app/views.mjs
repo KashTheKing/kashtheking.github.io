@@ -288,16 +288,17 @@ function door(kind, name, list, line) {
 }
 
 // Only link variations identified by the catalog. Similar names need not mean a matching pack.
-function counterpart(p, m) {
-  return m.live.find((other) => other.slug !== p.slug && !ui(other) && !ui(p) && free(p) !== free(other)
+function counterparts(p, m) {
+  return m.live.filter((other) => other.slug !== p.slug && !ui(other) && !ui(p) && free(p) !== free(other)
     && (other.slug === p.fullPack || other.fullPack === p.slug));
 }
 
 function home(m) {
   const models = m.live.filter((p) => !ui(p)), uis = m.live.filter(ui);
   const starters = models.filter(free);
-  const pairs = starters.filter((p) => counterpart(p, m));
-  const featured = [...pairs, ...starters.filter((p) => !pairs.includes(p))].slice(0, 4);
+  const pairs = starters.filter((p) => counterparts(p, m).length);
+  const featured = [...pairs, ...starters.filter((p) => !pairs.includes(p))]
+    .filter((p, i, all) => !p.fullPack || all.findIndex(x => x.fullPack === p.fullPack) === i).slice(0, 4);
   const cols = m.collections.filter((c) => c.slug !== 'ui');
   // each collection leads with a pack no other tile leads with, two more fanned behind it, so it reads as a set
   const used = new Set();
@@ -319,7 +320,7 @@ function home(m) {
       <section class="section" aria-labelledby="free-title">
         ${sectionHead('New free packs', 'free-title', ['All free packs', '/shop/free/'])}
         <div class="grid tiers">${featured.map((p) => {
-          const full = counterpart(p, m);
+          const [full] = counterparts(p, m);
           return `<div class="tier">${card(p)}${full ? card(full) : ''}</div>`;
         }).join('')}</div>
       </section>
@@ -443,7 +444,7 @@ function packPage(p, m) {
     : ['Textured, rigged and animated', `One model to insert, ${num(p.count)} assets inside`, 'Use in any game, including commercial ones'];
   const paras = String(p.description ?? '').split(/\n{2,}/).map((s) => s.trim()).filter(Boolean);
   const actions = buyActions(p, m.buy);
-  const sibling = counterpart(p, m);
+  const siblings = counterparts(p, m);
   return `<div class="wrap pack" data-pack="${esc(p.slug)}">
       ${crumbs([['Shop', '/shop/'], ui(p) ? ['UI packs', '/shop/ui/'] : ['Model packs', '/shop/models/']], p.name)}
       <div class="pack__top">
@@ -453,7 +454,7 @@ function packPage(p, m) {
           ${strip.length ? `<p class="strip">${strip.map((s) => `<span>${esc(s)}</span>`).join('')}</p>` : ''}
           ${priceHtml(p, ' price--hero')}
           ${actions ? `<div class="buy__actions" data-buy>${actions}</div>` : '<div class="buy__actions" data-buy></div>'}
-${sibling ? `          <a class="edition" href="/shop/${esc(sibling.page)}/">${free(p) ? 'Get the full pack' : 'Try the free pack'} · ${num(sibling.count)} models · ${priceText(sibling)} ${ICON.arrow}</a>` : ''}
+${siblings.map(sibling => `          <a class="edition" href="/shop/${esc(sibling.page)}/">${free(p) ? 'Get the full pack' : 'Try the free pack'} · ${num(sibling.count)} models · ${priceText(sibling)} ${ICON.arrow}</a>`).join('\n')}
           <ul class="buy__specs">${specs.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
         </aside>
       </div>
