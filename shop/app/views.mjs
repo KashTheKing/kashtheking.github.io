@@ -7,9 +7,12 @@ export const SITE = 'https://kashtheking.com';
 export const DISCORD = 'https://discord.gg/6HYgCk22eD';
 export const LIFETIME = {url: 'https://clearlydev.com/store/kashtheking', price: 99, was: 199, robux: '25,000', robuxWas: '50,000', image: '/shop/img/lifetime.jpg'};
 
-// Pages per style or theme. `match` picks packs; a collection with fewer than 2 packs gets no page. `ui` is the UI packs
+// Pages per style or theme. `match` picks packs; single-pack pages are allowed for pricing and VFX. `ui` is the UI packs
 // department. Words are what people type into Google, YouTube and the DevForum when they look for assets.
 export const COLLECTIONS = [
+  {slug: 'free', nav: 'Free', h1: 'Free model packs', title: 'Free Roblox Model Packs', lead: 'Free models for Roblox Studio.', match: (p) => !ui(p) && free(p)},
+  {slug: 'paid', nav: 'Paid', h1: 'Paid model packs', title: 'Paid Roblox Model Packs', lead: 'Full collections of models for Roblox Studio.', match: (p) => !ui(p) && !free(p)},
+  {slug: 'vfx', nav: 'VFX', h1: 'VFX packs', title: 'Roblox VFX and Particle Packs', lead: 'Particle effects for Roblox Studio.', match: (p) => vfx(p)},
   {slug: 'ui', nav: 'UI packs', h1: 'UI packs',
     title: 'Roblox UI Packs: Full Game UI for Roblox Studio',
     lead: 'Complete Roblox game interfaces: HUD, shop, inventory, rewards and settings screens, each as a plain ScreenGui to edit and as a Fusion 0.3 version with UI Labs stories.',
@@ -61,20 +64,15 @@ export const COLLECTIONS = [
 ];
 
 // The model packs page filters by look, first match wins: stud, voxel (pixel packs too), cute/cartoon, low poly.
+export const vfx = (p) => !ui(p) && (p.kind === 'vfx' || has(p,'VFX') || /\bvfx\b/i.test(p.name));
 export const LOOKS = [
+  {id: 'vfx', name: 'VFX', test: vfx},
   {id: 'stud', name: 'Stud', test: (p) => has(p, 'Stud')},
   {id: 'voxel', name: 'Voxel', test: (p) => has(p, 'Voxel') || /pixel/i.test(p.name)},
   {id: 'cartoon', name: 'Cute/Cartoon', test: (p) => has(p, 'Cute')},
   {id: 'lowpoly', name: 'Low Poly', test: () => true},
 ];
 export const lookOf = (p) => LOOKS.find((l) => l.test(p)).id;
-
-export const PLUGINS = [
-  {name: 'Infinite Ocean', href: '/infinite-ocean/', image: '/infinite-ocean/img/hero.jpg', w: 1601, h: 853},
-  {name: 'Flashback', href: '/flashback/', image: '/flashback/img/hero.png', w: 823, h: 481},
-  {name: 'Blockwork', href: 'https://github.com/KashTheKing/blockwork', image: '/assets/icons/blockwork.png', w: 256, h: 256, icon: true, out: true},
-  {name: 'All plugins', href: '/library/plugins', image: '/assets/icons/plugins.svg', w: 256, h: 256, icon: true},
-];
 
 const SOCIAL = [
   ['Discord', DISCORD], ['YouTube', 'https://youtube.com/@KashTheKingYT'], ['X', 'https://x.com/KashTheKing_X'],
@@ -86,7 +84,7 @@ const SOCIAL = [
 export const has = (p, t) => (p.tags ?? []).includes(t);
 /** A UI pack (kind "ui"): its count is screens, not models. */
 export const ui = (p) => p.kind === 'ui';
-export const units = (p) => (ui(p) ? 'screens' : 'models');
+export const units = (p) => (ui(p) ? 'screens' : vfx(p) ? 'effects' : 'models');
 export const what = (p) => (ui(p) ? 'Roblox UI Pack' : 'Roblox Asset Pack');
 export const free = (p) => Number(p.price) === 0;
 /** A UI pack with no Creator Store listing yet (still in Roblox moderation) shows Coming soon instead of a price. */
@@ -120,7 +118,7 @@ export function robux(d) {
 
 /** The search snippet: what it is, the style, the price, under ~160 characters. */
 export function metaDescription(p) {
-  const lead = ui(p) ? `${p.count ?? ''} full Roblox UI screens, static and Fusion.`.trim() : `${p.count ?? ''} ${style(p)} Roblox models, ${moves(p)}.`.trim();
+  const lead = vfx(p) ? `${p.count} Roblox particle effects.` : ui(p) ? `${p.count ?? ''} full Roblox UI screens, static and Fusion.`.trim() : `${p.count ?? ''} ${style(p)} Roblox models, ${moves(p)}.`.trim();
   const tail = ` ${priceOrSoon(p)}${soon(p) ? '' : ' on the Creator Store'}.`;
   const first = (p.description ?? '').split(/(?<=[.!?])\s/)[0];
   return `${lead} ${clip(first, Math.max(40, 158 - lead.length - tail.length))}${tail}`.replace(/\s+/g, ' ');
@@ -157,7 +155,7 @@ const normal = (p) => ({...p, tags: Array.isArray(p.tags) ? p.tags : [], slides:
 export function model(packs, {buy = {}, soon: later = []} = {}) {
   const all = (Array.isArray(packs) ? packs : []).filter((p) => p && p.slug && p.name).map(normal);
   const live = all.filter((p) => p.page && (p.url || ui(p)));
-  const collections = COLLECTIONS.map((c) => ({...c, packs: live.filter(c.match)})).filter((c) => c.packs.length >= 2);
+  const collections = COLLECTIONS.map((c) => ({...c, packs: live.filter(c.match)})).filter((c) => c.packs.length >= (['free', 'paid', 'vfx'].includes(c.slug) ? 1 : 2));
   const coming = (Array.isArray(later) ? later : []).filter((p) => p && p.name).map((p) => ({...normal(p), locked: true}));
   return {live, collections, soon: coming, buy: buy && typeof buy === 'object' ? buy : {}};
 }
@@ -176,7 +174,6 @@ export function resolve(pathname, query, m) {
   if (seg === '') return {kind: 'home', path};
   if (seg.includes('/')) return null;   // roblox/ and discord/ click-through pages, files
   if (seg === 'models' || seg === 'search') return {kind: 'catalog', id: seg, path};
-  if (seg === 'plugins') return {kind: 'plugins', path};
   if (seg === 'pack') {   // old /shop/pack/?p=<slug> links
     const want = typeof query?.get === 'function' ? query.get('p') : null;
     const p = want && m.live.find((x) => x.slug === want || x.page === want);
@@ -203,8 +200,9 @@ export function catalogOf(id, m) {
   const c = m.collections.find((x) => x.slug === id);
   if (!c) return null;
   const dept = deptOf(c.packs);
-  const desc = clip(`${c.lead} ${c.packs.length} packs, ${num(sum(c.packs))} ${dept === 'ui' ? 'screens' : 'models'}.`, 160);
-  return {id, packs: c.packs, soon: dept === 'ui' ? m.soon.filter(ui) : [], h1: c.h1, dept, section: dept === 'ui' ? 'ui' : 'models', unit: dept === 'ui' ? 'screens' : 'models',
+  const unit = id === 'vfx' ? 'effects' : dept === 'ui' ? 'screens' : 'models';
+  const desc = clip(`${c.lead} ${c.packs.length} packs, ${num(sum(c.packs))} ${unit}.`, 160);
+  return {id, packs: c.packs, soon: dept === 'ui' ? m.soon.filter(ui) : [], h1: c.h1, dept, section: dept === 'ui' ? 'ui' : 'models', unit,
     filter: 'tag', title: c.title, description: desc, ogDescription: clip(c.lead, 200), collection: c,
     crumbs: dept === 'ui' ? [['Shop', '/shop/']] : [['Shop', '/shop/'], ['Model packs', '/shop/models/']]};
 }
@@ -230,7 +228,7 @@ export const ICON = {
 /* ---------- shared pieces ---------- */
 
 const priceHtml = (p, cls = '') => (p.locked || soon(p) ? `<span class="price price--soon${cls}">Coming soon</span>`
-  : free(p) ? `<span class="price${cls}"><b>FREE</b></span>`
+  : free(p) ? `<span class="price price--free${cls}"><b>FREE</b></span>`
   : `<span class="price${cls}"><b>${money(p.price)}</b><span class="sr"> or</span> <small>R$ ${robux(p.price)}</small></span>`);
 
 const metaLine = (p) => [p.count ? `${num(p.count)} ${units(p)}` : '', look(p)].filter(Boolean).map(esc).join(' · ');
@@ -289,8 +287,17 @@ function door(kind, name, list, line) {
     </a>`;
 }
 
+// Only link variations identified by the catalog. Similar names need not mean a matching pack.
+function counterpart(p, m) {
+  return m.live.find((other) => other.slug !== p.slug && !ui(other) && !ui(p) && free(p) !== free(other)
+    && (other.slug === p.fullPack || other.fullPack === p.slug));
+}
+
 function home(m) {
   const models = m.live.filter((p) => !ui(p)), uis = m.live.filter(ui);
+  const starters = models.filter(free);
+  const pairs = starters.filter((p) => counterpart(p, m));
+  const featured = [...pairs, ...starters.filter((p) => !pairs.includes(p))].slice(0, 4);
   const cols = m.collections.filter((c) => c.slug !== 'ui');
   // each collection leads with a pack no other tile leads with, two more fanned behind it, so it reads as a set
   const used = new Set();
@@ -300,7 +307,7 @@ function home(m) {
     if (lead) used.add(lead.slug);
     const fan = [lead, ...art.filter((x) => x !== lead)].filter(Boolean).slice(0, 3);
     const cards = fan.map((p, i) => `<span class="tile__card tile__card--${i + 1}"><img src="${esc(src(p.image))}" alt="" width="720" height="720" loading="lazy" decoding="async"></span>`).reverse().join('');
-    return `<li><a class="tile" href="/shop/${c.slug}/"><span class="tile__art">${cards}</span><span class="tile__name">${esc(c.nav)}</span><span class="tile__count">${c.packs.length} packs</span></a></li>`;
+    return `<li><a class="tile" href="/shop/${c.slug}/"><span class="tile__art">${cards}</span><span class="tile__name">${esc(c.nav)}</span><span class="tile__count">${c.packs.length} ${c.packs.length === 1 ? 'pack' : 'packs'}</span></a></li>`;
   }).join('');
   const shelfNav = `<span class="shelf__nav"><button type="button" class="shelf__btn" data-shelf-prev aria-label="Earlier collections" hidden>${ICON.prev}</button><button type="button" class="shelf__btn" data-shelf-next aria-label="More collections" hidden>${ICON.next}</button></span>`;
   return `<h1 class="sr">KashTheKing Shop</h1>
@@ -309,11 +316,17 @@ function home(m) {
       ${door('ui', 'UI packs', uis, `${uis.length} packs · ${num(sum(uis))} screens`)}
     </section>
     <div class="wrap">
+      <section class="section" aria-labelledby="free-title">
+        ${sectionHead('New free packs', 'free-title', ['All free packs', '/shop/free/'])}
+        <div class="grid tiers">${featured.map((p) => {
+          const full = counterpart(p, m);
+          return `<div class="tier">${card(p)}${full ? card(full) : ''}</div>`;
+        }).join('')}</div>
+      </section>
+      <section class="section" aria-labelledby="new-title">${sectionHead('New paid packs', 'new-title', ['All paid packs', '/shop/paid/'])}<div class="grid">${models.filter((p) => !free(p) && !featured.some((f) => f.fullPack === p.slug)).slice(0, 8).map((p) => card(p)).join('')}</div></section>
       ${lifetime()}
-      <section class="section" aria-labelledby="new-title">${sectionHead('New model packs', 'new-title', ['All model packs', '/shop/models/'])}<div class="grid">${models.slice(0, 8).map((p) => card(p)).join('')}</div></section>
       <section class="section" aria-labelledby="ui-title" data-dept="ui">${sectionHead('UI packs', 'ui-title', ['All UI packs', '/shop/ui/'])}<div class="grid">${uis.slice(0, 4).map((p) => card(p)).join('')}</div></section>
       ${cols.length ? `<section class="section" aria-labelledby="cols-title"><div class="shead"><h2 id="cols-title">Collections</h2>${shelfNav}</div><ul class="shelf" data-shelf>${tiles}</ul></section>` : ''}
-      <section class="section" aria-labelledby="plugins-title">${sectionHead('Plugins', 'plugins-title', ['All plugins', '/shop/plugins/'])}<div class="plugins">${PLUGINS.slice(0, 3).map((x) => plugin(x)).join('')}</div></section>
     </div>`;
 }
 
@@ -325,19 +338,10 @@ function howToBuy() {
     </dl></section>`;
 }
 
-function plugin(x, h = 'h3') {
-  return `<a class="plugin" href="${esc(x.href)}"${x.out ? ' target="_blank" rel="noopener"' : ''}><span class="plugin__art${x.icon ? ' plugin__art--icon' : ''}"><img src="${esc(x.image)}" alt="" width="${x.w}" height="${x.h}" loading="lazy" decoding="async"></span><${h} class="plugin__name">${esc(x.name)}${x.out ? ICON.out : ''}</${h}></a>`;
-}
-
-function plugins() {
-  return `<section class="phead phead--plain"><div class="wrap">${crumbs([['Shop', '/shop/']], 'Plugins')}<h1>Plugins</h1></div></section>
-    <div class="wrap"><div class="plugins plugins--page">${PLUGINS.map((x) => plugin(x, 'h2')).join('')}</div></div>`;
-}
-
 /** The filter chips of a catalog: looks with counts on the model packs page, tags elsewhere. */
 export function chipsOf(c) {
   const all = [...c.packs, ...c.soon];
-  if (c.filter === 'look') return [['all', 'All', all.length], ...LOOKS.map((l) => [l.id, l.name, all.filter((p) => lookOf(p) === l.id).length]).filter((x) => x[2])];
+  if (c.filter === 'look') return [['all', 'All', all.length], ...['free','paid'].map((id) => [id, id === 'free' ? 'Free' : 'Paid', c.packs.filter((p) => free(p) === (id === 'free')).length]).filter((x) => x[2]), ...LOOKS.map((l) => [l.id, l.name, all.filter((p) => lookOf(p) === l.id).length]).filter((x) => x[2])];
   const count = new Map();
   for (const p of all) for (const t of p.tags) if (t !== 'UI') count.set(t, (count.get(t) ?? 0) + 1);
   // a chip that picks one pack is a search, not a filter; a row needs two real choices
@@ -349,7 +353,7 @@ export const SORTS = [['new', 'Newest'], ['low', 'Lowest price'], ['high', 'High
 
 /** A catalog's packs after the search box, the chip and the sort. Coming-soon packs always sit after the ones you can buy. */
 export function pick(c, {q = '', f = 'all', sort = 'new'} = {}) {
-  const keep = (p) => f === 'all' || (c.filter === 'look' ? lookOf(p) === f : p.tags.includes(f));
+  const keep = (p) => f === 'all' || (c.filter === 'look' ? (['free','paid'].includes(f) ? !p.locked && free(p) === (f === 'free') : lookOf(p) === f) : p.tags.includes(f));
   const shown = search(c.packs.filter(keep), q), waiting = search(c.soon.filter(keep), q);
   const order = {low: (a, b) => a.price - b.price, high: (a, b) => b.price - a.price, big: (a, b) => b.count - a.count}[sort];
   if (order) shown.sort(order);   // "new" keeps packs.json order
@@ -360,7 +364,7 @@ export const gridHtml = (list) => list.map((p, i) => card(p, {h: 'h2', lazy: i >
 export const countLine = (c, n) => {
   const total = c.packs.length + c.soon.length;
   const what = c.unit ? ` · ${num(sum(c.packs))} ${c.unit}` : '';
-  return n === total ? `${total} packs${what}` : `${n} of ${total} packs`;
+  return n === total ? `${total} ${total === 1 ? 'pack' : 'packs'}${what}` : `${n} of ${total} packs`;
 };
 
 function catalog(c, m) {
@@ -435,9 +439,11 @@ function packPage(p, m) {
   const strip = [p.count ? `${num(p.count)} ${units(p)}` : '', ...p.tags.filter((t) => t !== 'UI')].filter(Boolean);
   const specs = ui(p)
     ? [`${num(p.count)} full screens, every button working`, 'A static ScreenGui and a Fusion 0.3 version with UI Labs stories', 'Use in any game, including commercial ones']
+    : vfx(p) ? [`${num(p.count)} particle effects`, 'Use in Roblox Studio']
     : ['Textured, rigged and animated', `One model to insert, ${num(p.count)} assets inside`, 'Use in any game, including commercial ones'];
   const paras = String(p.description ?? '').split(/\n{2,}/).map((s) => s.trim()).filter(Boolean);
   const actions = buyActions(p, m.buy);
+  const sibling = counterpart(p, m);
   return `<div class="wrap pack" data-pack="${esc(p.slug)}">
       ${crumbs([['Shop', '/shop/'], ui(p) ? ['UI packs', '/shop/ui/'] : ['Model packs', '/shop/models/']], p.name)}
       <div class="pack__top">
@@ -447,6 +453,7 @@ function packPage(p, m) {
           ${strip.length ? `<p class="strip">${strip.map((s) => `<span>${esc(s)}</span>`).join('')}</p>` : ''}
           ${priceHtml(p, ' price--hero')}
           ${actions ? `<div class="buy__actions" data-buy>${actions}</div>` : '<div class="buy__actions" data-buy></div>'}
+          ${sibling ? `<a class="edition" href="/shop/${esc(sibling.page)}/">${free(p) ? 'Get the full pack' : 'Try the free pack'} · ${num(sibling.count)} models · ${priceText(sibling)} ${ICON.arrow}</a>` : ''}
           <ul class="buy__specs">${specs.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
         </aside>
       </div>
@@ -492,15 +499,9 @@ const finds = (c) => (c.id === 'models' ? 'Search model packs' : c.id === 'searc
 export function render(route, m) {
   if (route.kind === 'home') {
     return {kind: 'home', dept: 'models', section: null, html: home(m),
-      title: 'KashTheKing Shop: Roblox Asset Packs, UI Packs and Plugins', description: 'Roblox model asset packs, full game UI packs and plugins for Roblox Studio, by KashTheKing.',
-      canonical: `${SITE}/shop/`, ogType: 'website', ogTitle: 'KashTheKing Shop: Roblox Asset Packs, UI Packs and Plugins', ogImage: `${SITE}/shop/og-banner.jpg?v=66`,
+      title: 'KashTheKing Shop: Roblox Model Packs and UI Packs', description: 'Model packs and full game UI packs for Roblox Studio, by KashTheKing.',
+      canonical: `${SITE}/shop/`, ogType: 'website', ogTitle: 'KashTheKing Shop: Roblox Model Packs and UI Packs', ogImage: `${SITE}/shop/og-banner.jpg?v=66`,
       jsonld: [crumbLd([['KashTheKing', `${SITE}/`], ['Shop', `${SITE}/shop/`]])], preload: m.live.slice(0, 3).map((p) => src(p.image))};
-  }
-  if (route.kind === 'plugins') {
-    return {kind: 'plugins', dept: 'models', section: 'plugins', html: plugins(),
-      title: 'Roblox Studio Plugins | KashTheKing Shop', description: 'Plugins for Roblox Studio by KashTheKing: Infinite Ocean, Flashback and Blockwork.',
-      canonical: `${SITE}/shop/plugins/`, ogType: 'website', ogTitle: 'Roblox Studio Plugins', ogImage: `${SITE}/shop/og-banner.jpg?v=66`,
-      jsonld: [crumbLd([['KashTheKing', `${SITE}/`], ['Shop', `${SITE}/shop/`], ['Plugins', `${SITE}/shop/plugins/`]])]};
   }
   if (route.kind === 'catalog') {
     const c = catalogOf(route.id, m);
@@ -526,7 +527,6 @@ export function preload(route, m) {
   if (route.kind === 'pack') { const p = route.pack; return [src(p.slides[0] ?? p.image)].filter(Boolean); }
   if (route.kind === 'catalog') { const c = catalogOf(route.id, m); return c ? c.packs.slice(0, 8).map((p) => src(p.image)).filter(Boolean) : []; }
   if (route.kind === 'home') return [...m.live.filter((p) => !ui(p)).slice(0, 3), ...m.live.filter(ui).slice(0, 3)].map((p) => src(p.image)).filter(Boolean);
-  if (route.kind === 'plugins') return PLUGINS.map((x) => x.image);
   return [];
 }
 
@@ -551,7 +551,7 @@ export function headTags(v) {
 
 /** The showcase game: every pack's items placed in a real Roblox place, the best way to see them all. */
 const SHOWCASE = 'https://www.roblox.com/games/91734861985398/Shop-and-Showcase';
-const NAV = [['models', 'Model packs', '/shop/models/'], ['ui', 'UI packs', '/shop/ui/'], ['plugins', 'Plugins', '/shop/plugins/']];
+const NAV = [['models', 'Model packs', '/shop/models/'], ['ui', 'UI packs', '/shop/ui/']];
 
 export function header(section, find = 'Search packs') {
   return `<header class="top">
@@ -573,9 +573,8 @@ export function footer(m) {
   const list = (items) => `<ul>${items.map(([name, href, out]) => `<li><a href="${esc(href)}"${out ? ' target="_blank" rel="noopener"' : ''}>${esc(name)}</a></li>`).join('')}</ul>`;
   return `<footer class="foot">
   <div class="wrap foot__in">
-    <div class="news-slot" data-place="footer"></div>
     <nav class="foot__nav" aria-label="Footer">
-      <div><h2>Shop</h2>${list([['Model packs', '/shop/models/'], ['UI packs', '/shop/ui/'], ['Plugins', '/shop/plugins/'], ['Lifetime Pack', LIFETIME.url, true], ['All packs', '/shop/search/'], ['Library', '/library/']])}</div>
+      <div><h2>Shop</h2>${list([['Model packs', '/shop/models/'], ['UI packs', '/shop/ui/'], ['Lifetime Pack', LIFETIME.url, true], ['All packs', '/shop/search/'], ['Library', '/library/']])}</div>
       <div><h2>Collections</h2>${list(cols.map((c) => [c.nav, `/shop/${c.slug}/`]))}</div>
       <div><h2>KashTheKing</h2>${list(SOCIAL.map(([n, h]) => [n, h, true]))}</div>
       <div><h2>Legal</h2>${list([['Terms', '/terms.html'], ['Newsletter privacy', '/shop/newsletter-privacy.html'], ['Contact', '/contact.html']])}</div>
@@ -615,7 +614,6 @@ ${footer(m)}
 <p class="sr" id="route-status" aria-live="polite"></p>
 <script defer src="https://panel.kashtheking.com/t.js"></script><!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cd94b2bc49634d048aa496f6b380505d", "spa": true}'></script><!-- End Cloudflare Web Analytics -->
 <script src="/shop/sub.js" defer></script>
-<script src="/shop/news.js" defer></script>
 <script src="/shop/editor.js" defer></script>
 </body>
 </html>

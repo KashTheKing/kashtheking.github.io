@@ -7,7 +7,8 @@ import path from 'node:path';
 import {build, metaDescription, clip} from '../tools/seo.mjs';
 import * as V from '../shop/app/views.mjs';
 
-const repo = new URL('..', import.meta.url).pathname;
+import {fileURLToPath} from 'node:url';
+const repo = fileURLToPath(new URL('..', import.meta.url));
 function copy() {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'seo-'));
   const skip = /^(\.git|library|flashback|infinite-ocean|text-to-scratch|img|video|public|assets)$/;
@@ -68,7 +69,7 @@ test('style pages: own address, only their packs, linked from the shop and from 
 test('every link inside the shop goes to a page that exists', () => {
   const dir = copy();
   build(dir);
-  const pages = ['shop/index.html', 'shop/models/index.html', 'shop/ui/index.html', 'shop/plugins/index.html', 'shop/search/index.html', 'shop/100-stud-pets/index.html'];
+  const pages = ['shop/index.html', 'shop/models/index.html', 'shop/ui/index.html', 'shop/free/index.html', 'shop/paid/index.html', 'shop/vfx/index.html', 'shop/search/index.html', 'shop/100-stud-pets/index.html'];
   for (const rel of pages) {
     for (const [, href] of read(dir, rel).matchAll(/href="(\/shop\/[^"#?]*)/g)) {
       const file = href.endsWith('/') ? `${href}index.html` : href;
@@ -82,7 +83,7 @@ test('the browser renders the same page the build wrote', () => {
   const dir = copy();
   build(dir);
   const m = V.model(JSON.parse(read(dir, 'shop/packs.json')), {buy: JSON.parse(read(dir, 'shop/buy.json')), soon: JSON.parse(read(dir, 'shop/soon.json'))});
-  for (const p of ['/shop/', '/shop/models/', '/shop/ui/', '/shop/voxel/', '/shop/plugins/', '/shop/100-stud-pets/', '/shop/250-cute-sea-creatures/']) {
+  for (const p of ['/shop/', '/shop/models/', '/shop/ui/', '/shop/voxel/', '/shop/free/', '/shop/paid/', '/shop/vfx/', '/shop/100-stud-pets/', '/shop/250-cute-sea-creatures/']) {
     const route = V.resolve(p, new URLSearchParams(), m);
     assert.ok(route, p);
     assert.equal(main(read(dir, `${p.slice(1)}index.html`)), V.render(route, m).html, p);
@@ -116,7 +117,9 @@ test('catalog filters: chips, search words and sort; coming-soon packs stay last
   assert.deepEqual(V.pick(c, {q: 'mobs'}).map((p) => p.slug), ['b']);
   assert.deepEqual(V.pick(c, {sort: 'low'}).map((p) => p.slug), ['c', 'a', 'b', 'd']);
   assert.deepEqual(V.pick(c, {sort: 'big'}).map((p) => p.slug), ['b', 'a', 'c', 'd']);
-  assert.deepEqual(V.chipsOf(c).map((x) => x[0]), ['all', 'stud', 'voxel', 'lowpoly']);
+  assert.deepEqual(V.chipsOf(c).map((x) => x[0]), ['all', 'free', 'paid', 'stud', 'voxel', 'lowpoly']);
+  assert.deepEqual(V.pick(c, {f: 'free'}).map(p => p.slug), ['c']);
+  assert.deepEqual(V.pick(c, {f: 'paid'}).map(p => p.slug), ['a', 'b']);
   assert.equal(V.countLine(c, 4), '4 packs · 400 models');
   assert.equal(V.countLine(c, 1), '1 of 4 packs');
   assert.match(V.card(m.live[2]), /<b>FREE<\/b>/);
@@ -188,4 +191,25 @@ test('the trailer plays in the gallery and image slides keep their index for the
   const page = read(dir, 'shop/250-cute-sea-creatures/index.html');
   assert.match(page, /<video src="\/shop\/video\/sea-creatures\.mp4" poster="\/shop\/video\/sea-creatures\.jpg"/);
   assert.match(page, /<figure data-slide="0"><img src="\/shop\/img\/250CuteSeaCreatures\/01\.jpg"/);
+});
+
+test('editions link both ways and the storefront offers free packs first', () => {
+  const m = V.model(JSON.parse(read(repo, 'shop/packs.json')));
+  const home = V.render({kind:'home'},m).html;
+  assert.ok(home.indexOf('New free packs') >= 0 && home.indexOf('New free packs') < home.indexOf('New paid packs'));
+  assert.doesNotMatch(home, /plugins|blockwork|flashback|news-slot/i);
+  assert.ok(V.catalogOf('free',m).packs.every(V.free));
+  assert.ok(V.catalogOf('paid',m).packs.every(p => !V.free(p)));
+  assert.ok(V.catalogOf('vfx',m).packs.every(V.vfx));
+  const pairs = m.live.filter(p => p.fullPack);
+  assert.ok(pairs.length > 0);
+  for (const starter of pairs) {
+    const full = m.live.find(p => p.slug === starter.fullPack);
+    assert.ok(full && V.free(starter) && !V.free(full));
+    assert.ok(V.render({kind:'pack', pack:starter},m).html.includes('href="/shop/'+full.page+'/"'));
+    assert.ok(V.render({kind:'pack', pack:full},m).html.includes('href="/shop/'+starter.page+'/"'));
+  }
+  const ui = m.live.filter(V.ui);
+  assert.equal(new Set(ui.map(p => p.image)).size,ui.length);
+  for (const item of ui) assert.ok(item.image && (!item.image.startsWith('img/') || fs.existsSync(path.join(repo,'shop',item.image))));
 });
