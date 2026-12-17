@@ -91,7 +91,7 @@
     },
     {
         "slug": "ClassicForestFoliageFull",
-        "name": "Studded Forest",
+        "name": "Studded Forest (100 Models)",
         "price": 4.99,
         "count": 100,
         "description": "Classic stud trees & foliage pack with tons of diversity: oaks, pines, birches, willows, palms, autumn trees, dead trees, mossy stumps, fallen logs, bushes, ferns, wildflower patches, mushrooms, vines, hedges, berry shrubs, bamboo stalks, clover patches, forest rocks with moss.\n\nComplete 100-model paid collection. Built from classic Roblox parts with native stud surfaces, zero z-fighting, and ready-to-use welds & collisions.\n\nGreat for: obby, simulator, RPG, tycoon, and classic Roblox games.\n\nList of Items:\n- Weeping Willow\n- Palm Tree\n- Bamboo Cluster\n- Fern Clump\n- Wildflower Patch\n- Hedge Wall\n- Clover Patch\n- Vine Arch\n- Giant Toadstool\n- Tall Spruce\n- Cherry Blossom Tree\n- Apple Tree\n- Young Sapling\n- Hollow Tree Trunk\n- Tall Grass Tuft\n- Rose Bush\n- Cattail Reeds\n- Mossy Stepping Stones\n- Boxwood Topiary\n- Cypress Tree\n- Red Maple Tree\n- Snowy Fir Tree\n- Savanna Acacia Tree\n- Sunflower Cluster\n- Lily Pad Pond\n- Bramble Thicket\n- Tulip Garden Bed\n- Firewood Log Pile\n- Ivy Ruin Pil",
@@ -154,7 +154,7 @@
     },
     {
         "slug": "ClassicForestPackStud",
-        "name": "Studded Forest",
+        "name": "Studded Forest (8 Models)",
         "price": 2.99,
         "count": 8,
         "description": "Classic Forest Pack: old-school blocky trees, plants, rocks and props with real Roblox stud materials.\n\nGreat for: obbies, roleplay, survival, camping, tycoon and classic-style games.\n\nList of Items:\n- Trees (2): Oak Tree, Pine Tree\n- Plants (2): Bush, Flower Patch\n- Rocks (1): Rock Cluster\n- Props (2): Wooden Fence, Wooden Crate\n- Tools (1): Wood Axe\n\nSetup: move the \"Stud Materials (move into MaterialService)\" folder into MaterialService so the studs show.\n\nNative stud surfaces. No setup required.",
