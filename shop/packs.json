@@ -1,14 +1,14 @@
 [
     {
         "slug": "ClassicRockOreCaveFull",
-        "name": "Studded ROCK ORE & CAVE",
+        "name": "Studded Rock, Ore & Cave",
         "tags": [
             "Stud"
         ],
         "price": 4.99,
         "count": 100,
         "description": "Classic stud rock, ore & cave pack with tons of diversity: jagged boulders, mossy stones, flat stepping stones, basalt columns, stalagmites, stalactites, cave arches, stone cliffs, coal/iron/copper/gold/diamond/emerald/ruby/amethyst ore nodes, glowing crystal clusters, mine rubble, geode boulders.\n\nComplete 100-model paid collection. Built from classic Roblox parts with native stud surfaces, zero z-fighting, and ready-to-use welds & collisions.\n\nGreat for: obby, simulator, RPG, tycoon, and classic Roblox games.\n\nList of Items:\n- Stepping Stones\n- Stone Cliff Wall\n- Coal Ore Node\n- Copper Ore Node\n- Emerald Ore Node\n- Ruby Ore Node\n- Glowing Crystal Cluster\n- Mine Rubble Pile\n- Tall Rock Spire\n- Ore Mine Cart\n- Sapphire Ore Node\n- Silver Ore Node\n- Rock Ledge Slab\n- Cave Tunnel Entrance\n- Mine Support Frame\n- Lava Rock Vent\n- Quartz Crystal Spire\n- Ore Crate\n- Miner Pickaxe\n- Sandstone Mesa\n- Topaz Ore Node\n- Obsidian Boulder\n- Pebble Pile\n- Natural Rock Bridge\n- Mine Lantern Post\n- Min",
-        "image": null,
+        "image": "img/editions/ClassicRockOreCaveFull-orange.webp",
         "url": "https://create.roblox.com/store/asset/90886559561053",
         "page": "studded-rock-ore-and-cave"
     },
@@ -603,7 +603,8 @@
         "page": "studded-rock-ore-and-cave-free",
         "tags": [
             "Stud"
-        ]
+        ],
+        "fullPack": "ClassicRockOreCaveFull"
     },
     {
         "slug": "ClassicToolsWeaponsFree",

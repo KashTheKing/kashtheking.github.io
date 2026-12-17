@@ -201,7 +201,7 @@ export function catalogOf(id, m) {
   if (!c) return null;
   const dept = deptOf(c.packs);
   const unit = id === 'vfx' ? 'effects' : dept === 'ui' ? 'screens' : 'models';
-  const desc = clip(`${c.lead} ${c.packs.length} packs, ${num(sum(c.packs))} ${unit}.`, 160);
+  const desc = clip(`${c.lead} ${c.packs.length} ${c.packs.length === 1 ? 'pack' : 'packs'}, ${num(sum(c.packs))} ${unit}.`, 160);
   return {id, packs: c.packs, soon: dept === 'ui' ? m.soon.filter(ui) : [], h1: c.h1, dept, section: dept === 'ui' ? 'ui' : 'models', unit,
     filter: 'tag', title: c.title, description: desc, ogDescription: clip(c.lead, 200), collection: c,
     crumbs: dept === 'ui' ? [['Shop', '/shop/']] : [['Shop', '/shop/'], ['Model packs', '/shop/models/']]};
@@ -453,7 +453,7 @@ function packPage(p, m) {
           ${strip.length ? `<p class="strip">${strip.map((s) => `<span>${esc(s)}</span>`).join('')}</p>` : ''}
           ${priceHtml(p, ' price--hero')}
           ${actions ? `<div class="buy__actions" data-buy>${actions}</div>` : '<div class="buy__actions" data-buy></div>'}
-          ${sibling ? `<a class="edition" href="/shop/${esc(sibling.page)}/">${free(p) ? 'Get the full pack' : 'Try the free pack'} · ${num(sibling.count)} models · ${priceText(sibling)} ${ICON.arrow}</a>` : ''}
+${sibling ? `          <a class="edition" href="/shop/${esc(sibling.page)}/">${free(p) ? 'Get the full pack' : 'Try the free pack'} · ${num(sibling.count)} models · ${priceText(sibling)} ${ICON.arrow}</a>` : ''}
           <ul class="buy__specs">${specs.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
         </aside>
       </div>
@@ -482,7 +482,7 @@ function packMeta(p) {
     category: ui(p) ? 'Roblox UI pack' : 'Roblox asset pack', brand: {'@type': 'Brand', name: 'KashTheKing'},
     offers: {'@type': 'Offer', price: Number(p.price).toFixed(2), priceCurrency: 'USD', availability: `https://schema.org/${p.url ? 'InStock' : 'PreOrder'}`, ...(p.url && {url: p.url})},
   };
-  const kind = ui(p) ? 'Roblox UI Pack' : `${style(p) === 'low-poly' ? '' : `${style(p)[0].toUpperCase()}${style(p).slice(1)} `}Roblox Asset Pack`;
+  const kind = ui(p) ? 'Roblox UI Pack' : vfx(p) ? 'Roblox VFX Pack' : `${style(p) === 'low-poly' ? '' : `${style(p)[0].toUpperCase()}${style(p).slice(1)} `}Roblox Asset Pack`;
   return {
     title: `${p.name} - ${kind} | KashTheKing Shop`, description: desc, canonical: url, ogType: 'product',
     ogTitle: `${p.name} - ${what(p)} (${priceOrSoon(p)})`, ogDescription: clip(p.description || desc, 300),
