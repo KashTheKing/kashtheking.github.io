@@ -795,16 +795,17 @@
     },
     {
         "slug": "ClassicForestPackStud",
-        "name": "Studded Forest",
-        "price": 2.99,
+        "name": "Free Studded Forest",
+        "price": 0,
         "count": 8,
         "description": "Classic Forest Pack: old-school blocky trees, plants, rocks and props with real Roblox stud materials.\n\nGreat for: obbies, roleplay, survival, camping, tycoon and classic-style games.\n\nList of Items:\n- Trees (2): Oak Tree, Pine Tree\n- Plants (2): Bush, Flower Patch\n- Rocks (1): Rock Cluster\n- Props (2): Wooden Fence, Wooden Crate\n- Tools (1): Wood Axe\n\nSetup: move the \"Stud Materials (move into MaterialService)\" folder into MaterialService so the studs show.\n\nNative stud surfaces. No setup required.",
-        "image": "img/editions/ClassicForestPackStud-orange.webp",
+        "image": "img/editions/ClassicForestPackStud-green.webp",
         "url": "https://create.roblox.com/store/asset/74773828999943",
         "page": "studded-forest-8-models",
         "tags": [
             "Stud"
-        ]
+        ],
+        "fullPack": "ClassicForestFoliageFull"
     },
     {
         "slug": "100VoxelSpookyNight",
