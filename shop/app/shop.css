@@ -288,8 +288,6 @@ ul, ol { list-style: none; }
 .ph b { font-size: clamp(32px, 5vw, 56px); font-weight: 900; line-height: 1; }
 .ph span { font-size: 14px; font-weight: 800; }
 
-/* ---------- collections and plugins ---------- */
-
 .shelf__nav { display: flex; gap: 8px; }
 .shelf__btn {
   display: grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: var(--r); background: var(--raised); color: var(--ink);
@@ -319,20 +317,6 @@ ul, ol { list-style: none; }
 .tile:hover .tile__card--1, .tile:focus-visible .tile__card--1 { box-shadow: 0 0 0 3px var(--ground), 0 0 0 5px var(--accent); }
 .tile__name { font-size: 16px; font-weight: 800; line-height: 1.3; }
 .tile__count { color: var(--dim); font-size: 13px; font-weight: 600; }
-
-.plugins { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 22px; }
-.plugins--page { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 40px; }
-.plugin { display: grid; align-content: start; gap: 6px; text-decoration: none; outline: none; }
-.plugin__art { display: block; aspect-ratio: 16 / 9; margin-bottom: 8px; overflow: hidden; border-radius: var(--r); background: var(--raised); transition: box-shadow var(--fast) var(--ease); }
-.plugin__art img { width: 100%; height: 100%; object-fit: contain; }
-.plugin__art--icon {
-  display: grid; place-items: center;
-  background: linear-gradient(152deg, var(--orange) 0 15%, transparent 15.1%), linear-gradient(152deg, transparent 84%, var(--orange) 84.1%), #202227;
-}
-.plugin__art--icon img { width: min(38%, 168px); height: auto; aspect-ratio: 1; object-fit: contain; filter: drop-shadow(0 10px 18px rgba(0, 0, 0, .45)); }
-.plugin:hover .plugin__art, .plugin:focus-visible .plugin__art { box-shadow: 0 0 0 3px var(--ground), 0 0 0 5px var(--accent); }
-.plugin__name { display: flex; align-items: center; gap: 8px; font-size: 18px; font-weight: 800; }
-.plugin__name .i { width: 16px; height: 16px; color: var(--dim); }
 
 .how { padding-top: clamp(32px, 4vw, 48px); border-top: 1px solid var(--hair); }
 .how h2 { font-size: 22px; margin-bottom: 20px; }
@@ -566,8 +550,7 @@ html.is-loading main { opacity: .6; transition: opacity 200ms linear 120ms; }
   .chips { flex: 1 1 0; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 3px 28px 3px 3px; margin: -3px 0 -3px -3px; -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent); }
   .chip { flex: none; }
   .field--select { width: 152px; }
-  .plugins { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .plugins:not(.plugins--page) > :nth-child(3) { display: none; }
+
   .foot__nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
@@ -604,8 +587,7 @@ html.is-loading main { opacity: .6; transition: opacity 200ms linear 120ms; }
   .lifetime, .lifetime--compact { grid-template-columns: minmax(0, 1fr); grid-template-areas: "img" "text" "price" "btn"; }
   .lifetime--compact { grid-template-areas: "text" "price" "btn"; }
   .lifetime .btn { justify-self: stretch; }
-  .plugins, .plugins--page { grid-template-columns: minmax(0, 1fr); }
-  .plugins:not(.plugins--page) > :nth-child(3) { display: grid; }
+
   .top__brand img { height: 22px; }
 }
 
@@ -629,3 +611,11 @@ html.is-loading main { opacity: .6; transition: opacity 200ms linear 120ms; }
 .top__try:active { transform: translateY(2px); box-shadow: 0 0 0 var(--accent-base); }
 .top__try svg { width: 16px; height: 16px; }
 .buy__hint { margin: -4px 0 0; color: var(--dim); font-size: 14px; font-weight: 600; text-align: center; }
+
+/* Each free edition stays directly above its full pack, even as columns wrap. */
+.tier { display: grid; min-width: 0; align-content: start; gap: 24px; }
+.tier .card + .card { border-top: 1px solid var(--hair); padding-top: 18px; }
+.price--free b { color: #65e5a0; }
+.edition { display: flex; align-items: center; gap: 8px; margin-top: 16px; font-weight: 750; color: var(--accent); }
+.edition:hover { text-decoration: underline; }
+.edition .i { width: 1em; height: 1em; }

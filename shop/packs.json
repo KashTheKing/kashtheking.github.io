@@ -1,14 +1,14 @@
 [
     {
         "slug": "ClassicRockOreCaveFull",
-        "name": "Studded ROCK ORE & CAVE",
+        "name": "Studded Rock, Ore & Cave",
         "tags": [
             "Stud"
         ],
         "price": 4.99,
         "count": 100,
         "description": "Classic stud rock, ore & cave pack with tons of diversity: jagged boulders, mossy stones, flat stepping stones, basalt columns, stalagmites, stalactites, cave arches, stone cliffs, coal/iron/copper/gold/diamond/emerald/ruby/amethyst ore nodes, glowing crystal clusters, mine rubble, geode boulders.\n\nComplete 100-model paid collection. Built from classic Roblox parts with native stud surfaces, zero z-fighting, and ready-to-use welds & collisions.\n\nGreat for: obby, simulator, RPG, tycoon, and classic Roblox games.\n\nList of Items:\n- Stepping Stones\n- Stone Cliff Wall\n- Coal Ore Node\n- Copper Ore Node\n- Emerald Ore Node\n- Ruby Ore Node\n- Glowing Crystal Cluster\n- Mine Rubble Pile\n- Tall Rock Spire\n- Ore Mine Cart\n- Sapphire Ore Node\n- Silver Ore Node\n- Rock Ledge Slab\n- Cave Tunnel Entrance\n- Mine Support Frame\n- Lava Rock Vent\n- Quartz Crystal Spire\n- Ore Crate\n- Miner Pickaxe\n- Sandstone Mesa\n- Topaz Ore Node\n- Obsidian Boulder\n- Pebble Pile\n- Natural Rock Bridge\n- Mine Lantern Post\n- Min",
-        "image": null,
+        "image": "img/editions/ClassicRockOreCaveFull-orange.webp",
         "url": "https://create.roblox.com/store/asset/90886559561053",
         "page": "studded-rock-ore-and-cave"
     },
@@ -21,7 +21,7 @@
         "price": 4.99,
         "count": 100,
         "description": "100 original blocky voxel survival assets in pixel-art style: crafting resources, food and potions, workbench, furnace, forge and campfire, tents, a log cabin and a treehouse, a modular log base-building kit on a 4-stud grid, chests, barrels and crates, torches and lanterns, traps and defences, camping gear and wilderness nature.\nGreat for: survival, crafting, base building, sandbox, open world, island and zombie games.\nList of Items:\n- Shelter (9): Cabin, Treehouse, BigTent, Tent, RoundHut, LeanTo, Shed, Bed, Hammock\n- Stations (10): Campfire, Furnace, Workbench, CookingPot, Forge, Anvil, DryingRack, Grindstone, RainCollector, TanFrame\n- Base Kit (14): WallLog, WallDoor, WallWindow, WallHalf, FloorPlank, Foundation, RoofSlope, RoofPeak, Stairs, Gate, FenceLog, StoneWall, Pillar, Ladder\n- Storage (7): ChestWood, ChestIron, Barrel, Crate, CrateLarge, Sack, WeaponRack\n- Nature (13): PineTree, OakTree, BirchTree, DeadTree, Boulder, IronNode, GoldNode, CoalNode, Crystals, BerryBush, Bush, ",
-        "image": "https://tr.rbxcdn.com/180DAY-d11faef327da88ed01c2b94b64bb14f0/420/420/Image/Png/noFilter",
+        "image": "img/editions/VoxelSurvival-orange.webp",
         "url": "https://create.roblox.com/store/asset/94231819044537",
         "page": "voxel-survival"
     },
@@ -34,7 +34,7 @@
         "price": 4.99,
         "count": 100,
         "description": "Chunky voxel ocean pack: blocky sea water, waves, reefs, rocks, islands and sea props built from square-pixel blocks, ready to drop into your map.\n\nGreat for: island survival, fishing, pirate and sea adventure games, tropical maps, obbies and showcases.\n\nList of Items:\n- Ocean: water blocks, waves, reef and coral pieces\n- Islands: sandy islands, rocks and palm-style plants\n- Props: sea props and blocky details for your scene",
-        "image": "https://tr.rbxcdn.com/180DAY-8cd3a25cac2a5238c937fe02b9b7e4dc/420/420/Image/Png/noFilter",
+        "image": "img/editions/VoxelOcean-orange.webp",
         "url": "https://create.roblox.com/store/asset/93749527965231",
         "page": "voxel-ocean"
     },
@@ -47,7 +47,7 @@
         "price": 4.99,
         "count": 100,
         "description": "Chunky voxel prehistoric world: dinosaurs, babies, flying and sea reptiles, ice age mammals, eggs, fossils, plants, terrain, cavemen and huge landmark pieces, all original designs with square-pixel faces.\nGreat for: dinosaur parks, survival and tycoon games, hatchery and egg collecting simulators, museum and fossil digging games, caveman and Stone Age adventures.\nList of Items:\n- Carnivores (10): Rexor, Dashraptor, Spinoback, Compy, Crownjaw, Featherclaw, Crestjaw, Fishsnatcher, Stalker, Snapper\n- Herbivores (12): Trikor, Spikeback, Armorclub, Bonehead, Tubecrest, Duckbill, Longneck, Frillhorn, Thornback, Finback, Beakrunner, Clawfoot\n- Babies (8): BabyTrikor, BabyRexor, BabyLongneck, BabyRaptor, BabySpike, BabyArmor, BabyDuckbill, BabyBonehead\n- Flyers (6): Pteros, Skyfisher, Rhampho, Glider, BabyPteros, Quetzal\n- Marine (6): Plesio, Ichthy, Seabiter, Ammonite, Trilobite, Armorfish\n- Ice Age (6): Mammoth, Sabercat, GiantSloth, WoolRhino, Glyptodon, CaveBear\n- Eggs (6): EggPlain, EggSp",
-        "image": "https://tr.rbxcdn.com/180DAY-304497197f2d554b9fbe6a6e6b7d188d/420/420/Image/Png/noFilter",
+        "image": "img/editions/VoxelDinos-orange.webp",
         "url": "https://create.roblox.com/store/asset/73340005922318",
         "page": "voxel-dinosaurs"
     },
@@ -60,20 +60,28 @@
         "price": 4.99,
         "count": 100,
         "description": "100 sharp, blocky studded vehicles in classic Roblox stud style: cars, trucks, bikes, buses, trains, construction and farm machines, planes, boats and fantasy rides, from a 3-stud skateboard to a 45-stud cargo ship. One texture, no outline. Wheels are separate parts with their own bones.\n\nGreat for: driving, city, tycoon, racing, transport and adventure games.\n\nList of Items:\n- Cars (16): SportsCar, Sedan, MuscleCar, Pickup, SUV, Coupe, Hatchback, Van, Taxi, PoliceCar, Ambulance, Limo, Buggy, RallyCar, RaceCar, Kart\n- Trucks (11): FireTruck, BoxTruck, Tanker, DumpTruck, Flatbed, TowTruck, CementMixer, GarbageTruck, SemiTruck, CarCarrier, LogTruck\n- Bikes (8): Motorbike, Scooter, Bicycle, ATV, Quad, Chopper, DirtBike, Tricycle\n- Buses (6): CityBus, SchoolBus, DoubleDecker, Minibus, Coach, Tram\n- Trains (8): Locomotive, BulletTrain, BoxCar, TankCar, FlatCar, Caboose, PassengerCar, Train\n- Construction (8): Excavator, Bulldozer, MobileCrane, Forklift, RoadRoller, WheelLoader, SkidSteer, G",
-        "image": "https://tr.rbxcdn.com/180DAY-10356f58a87d037061df787e7f7830aa/420/420/Image/Png/noFilter",
+        "image": "img/editions/StudVehicles-orange.webp",
         "url": "https://create.roblox.com/store/asset/96247409883655",
         "page": "studded-vehicles"
     },
     {
         "slug": "CombatVFXPack",
         "name": "Combat Particle VFX Pack",
-        "tags": [],
+        "tags": [
+            "VFX",
+            "Combat"
+        ],
         "price": 4.99,
         "count": 100,
         "description": "Give your combat a punch with 100 layered particle effects built for Roblox. This Model contains 482 hand-tuned ParticleEmitter layers across 10 categories, using 16 custom transparent particle textures and zero 3D meshes, so it stays light on performance.\n\nCategories include Sword Slashes, Impacts and Hitsparks, Fire and Inferno, Lightning and Thunder, Ice and Frost, Wind and Kinetic, Void and Shadow, Holy and Radiant, Earth, Poison and Nature, and Ultimate Finishers.\n\nIncludes a VFXPlayer ModuleScript so you can trigger any effect by name from your own scripts.\n\nGreat for: combat games, RPGs, fighting games, obbies with power-ups, and anyone who wants polished hit feedback.\n\nList of Items:\n- 100 combat particle effects (482 emitter layers)\n- 16 custom particle textures\n- VFXPlayer ModuleScript",
-        "image": "https://tr.rbxcdn.com/180DAY-6c21105b4834668cea390c5f26dd98ca/420/420/Model/Png/noFilter",
+        "image": "img/editions/CombatVFXPack-orange.webp",
         "url": "https://create.roblox.com/store/asset/77958029271028",
-        "page": "combat-particle-vfx-pack"
+        "page": "combat-particle-vfx-pack",
+        "kind": "vfx",
+        "slides": [
+            "img/editions/CombatVFXPack-orange.webp",
+            "img/editions/Combat-demo.webp"
+        ]
     },
     {
         "slug": "GoldRushTycoon",
@@ -85,7 +93,7 @@
         "price": 6.99,
         "count": 4,
         "description": "A gritty frontier western game UI for tycoon and mining games: sun-bleached wanted-poster parchment, scorched leather straps and scratched brass. Four full screens wired as one game UI: a HUD (rolling dollar and gold nugget counters on one leather strap, an income tag, a sheriff-star claim level badge, a burnt-edge ore cart bar with a Sell button, and a dock of brass menu buttons), a General Store with Tools, Mules and Dynamite tabs of rope-bordered item cards by rarity, a Mine Upgrades board of claim shafts with level pips, output and unlocks, and a Bounty Board of wanted posters for sheriff jobs with hunt progress, rewards and Claim. Every HUD button opens its menu. It comes twice: a static version to drop in StarterGui and edit in Properties, and a Fusion 0.3 version with eased springs, rolling numbers, sliding tabs, glowing embers, nugget bursts on claimed bounties and a UI Labs story for every piece.",
-        "image": "https://tr.rbxcdn.com/180DAY-fb4974e8b5ccce33ee5b7bd215da6d9b/420/420/Model/Png/noFilter",
+        "image": "img/editions/GoldRushTycoon-sky.webp",
         "url": "https://create.roblox.com/store/asset/110009117831961",
         "page": "gold-rush-ui-pack-frontier"
     },
@@ -99,7 +107,7 @@
         "price": 7.99,
         "count": 5,
         "description": "A gritty post-apocalypse survival UI kit in rusted sheet metal, duct tape, stencilled canvas and oily black with a toxic green accent. Five full screens wired into one game UI: a HUD (health, hunger, thirst and radiation gauges, a compass strip, caps counter, hotbar and menu levers), a Scavenged Inventory (weighted grid with condition pips, item details, eat, equip and drop), a Workbench crafting screen (recipes, parts against your pack, craft with sparks), a Wasteland Map region select (pins, danger and loot ratings, travel) and a \"Dead in the Dust\" respawn screen. Every HUD lever opens its real menu. It comes twice: a static version to drop in StarterGui and edit in Properties, and a Fusion 0.3 version with eased, no-overshoot animations, drifting dust and welding sparks, and a UI Labs story for every screen and component.",
-        "image": "https://tr.rbxcdn.com/180DAY-fb4974e8b5ccce33ee5b7bd215da6d9b/420/420/Model/Png/noFilter",
+        "image": "img/editions/DustbowlSurvival-sky.webp",
         "url": "https://create.roblox.com/store/asset/104354890079210",
         "page": "dustbowl-ui-pack-wasteland"
     },
@@ -113,7 +121,7 @@
         "price": 7.99,
         "count": 4,
         "description": "A gritty samurai fighting game UI on torn rice paper, lacquered black wood and frayed rope, in ink black, bone white and faded indigo with a blood red hanko seal. Four full screens: a Duel HUD (both fighters' health and posture bars, round timer on an iron tsuba, round wins, diamond stance pips, combo counter, ryo purse and a dock of wax seal buttons), Style Select (fighting styles and katanas to equip or buy, with ink-wash stat bars), a Dojo Ranking leaderboard (Season, Friends and Clan tabs, top three rank cards, your own row) and a Victory or Defeat result screen. Every HUD button opens its menu. It comes twice: a static version to drop in StarterGui and edit in Properties, and a Fusion 0.3 version with smooth eased animations, ink and petal particles, the whole game UI wired in App.luau and a UI Labs story for every piece.",
-        "image": "https://tr.rbxcdn.com/180DAY-fb4974e8b5ccce33ee5b7bd215da6d9b/420/420/Model/Png/noFilter",
+        "image": "img/editions/RoninDuelFighting-sky.webp",
         "url": "https://create.roblox.com/store/asset/104727491557302",
         "page": "ronin-duel-ui-pack-samurai"
     },
@@ -127,7 +135,7 @@
         "price": 7.99,
         "count": 5,
         "description": "A gritty souls-like dark fantasy RPG UI in the spirit of Deepwoken: cracked grey stone and riveted iron frames over soot black, with bone white text, tarnished gold trim and an ember orange accent. Five full screens: a HUD (health, stamina and ether bars, an eight-slot hotbar, a compass and status effects), a Character sheet (attributes you can level, equipment slots, derived stats), an Inventory (a weighted grid with rarity borders, item details, Equip and Drop), a Talent tree (three trees, ranks and points) and a You Have Fallen death and respawn screen. Every HUD button opens its real menu. It comes twice: a static version to drop in StarterGui and edit in Properties, and a Fusion 0.3 version with gentle eased springs, iron buttons that sink when pressed, rolling numbers, ember particles and a UI Labs story for every piece.",
-        "image": "https://tr.rbxcdn.com/180DAY-fb4974e8b5ccce33ee5b7bd215da6d9b/420/420/Model/Png/noFilter",
+        "image": "img/editions/AshenOathRPG-sky.webp",
         "url": "https://create.roblox.com/store/asset/87132928633309",
         "page": "ashen-oath-ui-pack-gritty-rpg"
     },
@@ -141,7 +149,7 @@
         "price": 6.99,
         "count": 6,
         "description": "A gothic medieval horror UI kit in charcoal stone, blood crimson, torch gold and dark oak, with iron-banded buttons and flickering torch glows. Six full screens make a complete game UI: a Main Menu on a castle gate (Play, Lobby, Settings), a HUD with stamina and lantern oil bars, a key and item hotbar, an objective banner and a menu dock, a Lobby with a party list, ready buttons and chapter select, a Shop of lanterns, charms and revives on item cards, a Revive death prompt with revive and spectate, and a Settings window with toggles and sliders. It comes twice: a static version to drop in StarterGui and edit in Properties, and a Fusion 0.3 version where every HUD button opens its menu, buying spends your gold, presses sink into their iron lips, numbers roll, tabs and toggles slide and torches flicker, with a UI Labs story for every screen and piece.",
-        "image": "https://tr.rbxcdn.com/180DAY-fb4974e8b5ccce33ee5b7bd215da6d9b/420/420/Model/Png/noFilter",
+        "image": "img/editions/CursedCastleHorror-sky.webp",
         "url": "https://create.roblox.com/store/asset/105745394075353",
         "page": "cursed-castle-ui-medieval"
     },
@@ -155,7 +163,7 @@
         "price": 7.99,
         "count": 6,
         "description": "A full enchanted-fantasy RPG game UI in royal purple, gold trim, ruby and emerald with glowing gems: a Main Menu (Play, Continue and a Settings panel over a dragon crest), a HUD (health, mana and XP bars, level badge, quest tracker, gold and gem counters, a six-slot ability hotbar with mana costs and cooldowns, and menu buttons), an Inventory (eight equipment slots, stats, tabs and an item grid with rarity borders, Equip and Sell), a Quest Log (quest list with progress, objectives, rewards, Track and Claim), a Skill Tree (three branches of unlockable skill nodes with ranks and point costs) and a Reward popup. Every HUD button opens its real menu, all wired together in App.luau. It comes twice: a static version to drop in StarterGui and edit in Properties, and a Fusion 0.3 version with gentle spring presses, rolling numbers, sliding tabs, sparkle bursts on rewards and a UI Labs story for every piece.",
-        "image": "https://tr.rbxcdn.com/180DAY-fb4974e8b5ccce33ee5b7bd215da6d9b/420/420/Model/Png/noFilter",
+        "image": "img/editions/FantasyDragonRPG-sky.webp",
         "url": "https://create.roblox.com/store/asset/71625003945072",
         "page": "dragon-quest-ui-pack-fantasy"
     },
@@ -169,7 +177,7 @@
         "price": 6.99,
         "count": 5,
         "description": "A glossy cartoon mining simulator UI with five full screens wired together as one game UI: a HUD (coins, gems, level star with XP bar, rebirth boost, backpack capacity bar, pickaxe power and a menu dock), a Shop with Pickaxes and Backpacks tabs and item card grids, a Pets menu with equip buttons and Equip Best, an Egg Hatch popup with chances and a hatch reveal, and a Rebirth popup with multipliers and progress. Every dock button opens its menu. It comes twice: a static version to drop in StarterGui and edit in Properties, and a Fusion 0.3 version with glossy buttons that sink into their lip, rolling counters, sliding tabs, swaying light rays, sparkle and confetti hatches, and a UI Labs story for every piece. Includes 6 pickaxes, 6 backpacks, 6 mining pets and 4 eggs.",
-        "image": "https://tr.rbxcdn.com/180DAY-fb4974e8b5ccce33ee5b7bd215da6d9b/420/420/Model/Png/noFilter",
+        "image": "img/editions/CartoonMiningSim-sky.webp",
         "url": "https://create.roblox.com/store/asset/128329637534153",
         "page": "mining-sim-ui-pack-cartoon"
     },
@@ -184,7 +192,7 @@
         "price": 6.99,
         "count": 5,
         "description": "A chunky stud-style kart racing game UI with five full screens: a Main Menu (Play, Garage, Settings and the equipped kart on a studded pedestal), a Race HUD (place, lap counter, race clock, standings, coins, speedometer with boost bar and a dock that opens every menu), a Garage (kart, wheel and engine tabs with speed and handling stat bars and buy and equip buttons), Race Results (a podium, a leaderboard with coin rewards and a Claim button) and Settings (music, sounds, volume, camera shake and KM/H). Primary red, royal blue, sunny yellow and grass green with dark navy outlines and studded title bars. It comes twice: a static version to drop in StarterGui and edit in Properties, and a Fusion 0.3 version wired together as a full game UI, with lip buttons that sink when pressed, rolling counters, sliding tabs and toggles, confetti and sparkle bursts, and a UI Labs story for every screen and piece.",
-        "image": "https://tr.rbxcdn.com/180DAY-fb4974e8b5ccce33ee5b7bd215da6d9b/420/420/Model/Png/noFilter",
+        "image": "img/editions/StudKartRacing-sky.webp",
         "url": "https://create.roblox.com/store/asset/72423996228098",
         "page": "kart-racing-ui-pack-stud"
     },
@@ -197,7 +205,7 @@
         "price": 4.99,
         "count": 100,
         "description": "Build your own Christmas village: 100 studded winter holiday props in solid festive red, pine green, snow white and gold, from a 2-stud ornament to a 30-stud town-square tree. Decorated and snowy pine trees, wrapped presents whose lids open, string lights, lamp posts and a walk-through light arch, tree ornaments, candy canes, cookies and a gingerbread house, sleds and sleighs, walk-in log cabins and a gift workshop with doors that open, modular log walls, snow hills, a snow fort and an igloo, Christmas market stalls and a chestnut cart, plus wreaths, a fireplace with stockings and a town clock whose hands turn. No characters, no text: just the place and its props.\nGreat for: Christmas and winter events, holiday obby, tycoon and simulator, roleplay towns, Christmas markets, showcase and hangout games.\nList of Items:\n- Trees (10): decorated Christmas tree with gifts, giant town-square tree with lights, white frosted tree, snowy pine, tall pine, small pine, snow-laden pine, potted tree, t",
-        "image": "https://tr.rbxcdn.com/180DAY-3a10a5bb46d52504426fb01b52b67239/420/420/Image/Png/noFilter",
+        "image": "img/editions/StudChristmas-orange.webp",
         "url": "https://create.roblox.com/store/asset/87982894581821",
         "page": "christmas-asset-pack-stud"
     },
@@ -210,7 +218,7 @@
         "price": 4.99,
         "count": 100,
         "description": "100 voxel Halloween assets built from cubes on a grid, in separate solid-colour parts: carved jack-o'-lanterns and pumpkins, a haunted house, chapel and witch hut with opening doors, graves, a crypt and a mausoleum, iron fences and gates that swing open, dead and autumn trees, candy, lanterns and candles, cauldrons and potions, spooky props and terrain.\nGreat for: Halloween events, haunted house and horror maps, trick-or-treat simulators, graveyard obbies, spooky towns and seasonal lobbies.\nList of Items:\n- Pumpkins (10): JackOLantern, Pumpkin, TallPumpkin, SquatPumpkin, WhitePumpkin, GiantPumpkin, PumpkinStack, ScaryPumpkin, PumpkinCart, PumpkinPatch\n- Graves (10): Tombstone, CrossGrave, Obelisk, CrackedGrave, SlabGrave, GraveMound, OpenGrave, Coffin, Crypt, Mausoleum\n- Fences (10): IronFence, IronGate, SpikedFence, PicketFence, BrokenPicket, WoodFence, WoodGate, StoneWall, CrumbledWall, GraveyardArch\n- Haunted House (10): HauntedHouse, CreepyCottage, OldChapel, BellTower, WitchHut, G",
-        "image": "https://tr.rbxcdn.com/180DAY-6bf681967dd3a984f32dd3212a690882/420/420/Image/Png/noFilter",
+        "image": "img/editions/VoxelHalloween-orange.webp",
         "url": "https://create.roblox.com/store/asset/128617332521945",
         "page": "halloween-asset-pack-voxel"
     },
@@ -223,7 +231,7 @@
         "price": 4.99,
         "count": 100,
         "description": "100 Halloween graveyard props in Stud style: crypts and mausoleums with glowing purple windows, a haunted house, gravestones and coffins, iron fences and gates, dead trees, spooky pines and floating islands, jack-o-lanterns and pumpkins, cauldrons, witch props, lamps and candles, skulls, webs and candy, in solid stone grey, pumpkin orange, bone white and witch purple, from a 1.0-stud wrapped sweet to a 45-stud haunted house. The gates swing open and the coffin lids lift (rigged and animated).\nGreat for: Halloween events, graveyards and haunted maps, horror and obby games, trick-or-treat games, tycoon and simulator decor, and showcase builds.\nList of Items:\n- Candy (10): lollipops (round and square), a wrapped sweet, a chocolate bar, candy corn, an empty trick-or-treat bucket, an empty candy bowl, a caramel apple, a pumpkin cupcake, a pumpkin cookie\n- Bones (8): a skull, a skull pile, a bone pile, a rib cage, an eyeball, two spider webs, a skull with a candle\n- Pumpkins (11): pumpkins (",
-        "image": "https://tr.rbxcdn.com/180DAY-5189a643e71c5a038d215e22dedc31fe/420/420/Image/Png/noFilter",
+        "image": "img/editions/StudHalloween-orange.webp",
         "url": "https://create.roblox.com/store/asset/132607363698144",
         "page": "halloween-asset-pack-stud"
     },
@@ -237,7 +245,7 @@
         "price": 7.99,
         "count": 6,
         "description": "A dark sci-fi horror game UI in gunmetal grey, warning red, hazard amber and cold white, with thin glowing strokes, bracketed terminal windows and scanlines. Six full screens wired together as one game UI: a Main Menu, a HUD with oxygen, stamina and flashlight battery bars, scrap, a tracked objective, a hotbar and a menu dock, an Inventory grid with item details, Use and Salvage, an Objectives log with tracking, a Pause menu with Audio, Video and Controls settings, and a Game Over screen. It comes twice: a static version to drop in StarterGui and edit in Properties, and a Fusion 0.3 version with smooth eased springs, sliding tabs and switches, rolling numbers, drifting sparks and scanline sweeps, and a UI Labs story for every screen and component.",
-        "image": "https://tr.rbxcdn.com/180DAY-fb4974e8b5ccce33ee5b7bd215da6d9b/420/420/Model/Png/noFilter",
+        "image": "img/editions/DerelictStationHorror-sky.webp",
         "url": "https://create.roblox.com/store/asset/89797224844370",
         "page": "derelict-station-ui-sci-fi"
     },
@@ -251,7 +259,7 @@
         "price": 6.99,
         "count": 5,
         "description": "A full medieval tycoon game UI in carved slate stone, royal blue, gold trim, oak and banner red. Five complete screens: a Main Menu with hanging banners and the royal crest, a HUD with gold, wood and stone counters, a cash-flow bar that pays out, a menu dock and a Royal Decree quest, a Build menu with Walls, Farms and Towers banner tabs and build cards, an Upgrades list with level pips, and Settings with lever toggles and a volume slider. Every HUD button opens its real menu. It comes twice: a static version to drop in StarterGui and edit in Properties, and a Fusion 0.3 version with gentle springy buttons, rolling counters, sliding windows, sparkle bursts and a UI Labs story for every screen and component.",
-        "image": "https://tr.rbxcdn.com/180DAY-fb4974e8b5ccce33ee5b7bd215da6d9b/420/420/Model/Png/noFilter",
+        "image": "img/editions/KingdomForgeTycoon-sky.webp",
         "url": "https://create.roblox.com/store/asset/94874837350573",
         "page": "kingdom-tycoon-ui-medieval"
     },
@@ -264,7 +272,7 @@
         "price": 4.99,
         "count": 93,
         "description": "93 Halloween map decorations in Stud style: pumpkins and jack-o-lanterns, gravestones, crypts and coffins, iron and wood fences, candles and lanterns, witch props, bones and skulls, signs and cobwebs, dead trees and mushrooms, in solid pumpkin orange, stone grey, bone white and witch purple with glowing faces, from a 0.9-stud candle to a 12-stud dead tree. Gates, doors, coffin lids, the cauldron lid and the hanging lantern are rigged and animated.\nGreat for: Halloween events, haunted houses and graveyards, horror and obby maps, trick-or-treat games, tycoon and simulator decor, and showcase builds.\nList of Items:\n- Pumpkins (14): pumpkins (orange, tall, flat, white, warty green, tiny), five jack-o-lanterns (happy, angry, grinning, white, tall), a pumpkin stack, a pumpkin patch and a pumpkin in a witch hat\n- Graveyard (14): gravestones (round, cross, square, broken, skull, mossy), an obelisk, a grave slab, a crypt with an opening gate, a mausoleum with an opening door, three coffins with",
-        "image": "https://tr.rbxcdn.com/180DAY-291e5753d95e2b4bec8b869b2bdb8855/420/420/Image/Png/noFilter",
+        "image": "img/editions/HalloweenDecor-orange.webp",
         "url": "https://create.roblox.com/store/asset/97385084104796",
         "page": "halloween-decor-pack-stud"
     },
@@ -278,7 +286,7 @@
         "price": 6.99,
         "count": 5,
         "description": "A bold cartoon pet simulator UI in cherry red, sky blue, lemon yellow and leaf green, with thick black outlines and glossy buttons. Five full screens make a whole game UI: a HUD (coins, gems, level star with XP bar, active boosts, equipped pets and Shop, Pets, Eggs and Quests buttons), a Pets inventory with rarity cards, Equip and Equip Best, an Egg Hatch prompt with chances and a hatch reveal, a Shop with Eggs and Boosts tabs, and Daily Quests with progress bars and Claim. It comes twice: a static version to drop in StarterGui and edit in Properties, and a Fusion 0.3 version where every HUD button opens its menu, hatching spends coins and fills the inventory, quests pay out, with smooth eased springs, sparkle and confetti bursts and a UI Labs story for every piece.",
-        "image": "https://tr.rbxcdn.com/180DAY-fb4974e8b5ccce33ee5b7bd215da6d9b/420/420/Model/Png/noFilter",
+        "image": "img/editions/CartoonPetSim-sky.webp",
         "url": "https://create.roblox.com/store/asset/104520443834190",
         "page": "pet-sim-ui-pack-cartoon"
     },
@@ -293,7 +301,7 @@
         "price": 6.99,
         "count": 5,
         "description": "A complete classic-stud obby game UI in primary red, royal blue, sunny yellow and grass green with dark navy outlines and studded faces. Five full screens: a Main Menu (OBBY RUSH! logo, Play, Shop, Daily and Settings buttons, your run and today's reward), a HUD (coins, best stage, stage counter with a checkpoint progress bar, Shop, Daily, Settings and Menu buttons and a big Skip Stage button), a Shop with Gamepasses and Skips tabs, Daily Rewards (a week of tiles with a Day 7 jackpot, streak bar and timer) and Settings (slide toggles, a volume slider, Save). Every HUD button opens its real menu. It comes twice: a static version to drop in StarterGui and edit in Properties, and a Fusion 0.3 version with the whole UI wired together (buying spends coins, skips stack up, rewards burst with sparkles), smooth eased springs on every button, and a UI Labs story for every screen and piece.",
-        "image": "https://tr.rbxcdn.com/180DAY-fb4974e8b5ccce33ee5b7bd215da6d9b/420/420/Model/Png/noFilter",
+        "image": "img/editions/StudObbyRush-sky.webp",
         "url": "https://create.roblox.com/store/asset/102460556624846",
         "page": "obby-rush-ui-pack-stud"
     },
@@ -306,7 +314,7 @@
         "price": 4.99,
         "count": 100,
         "description": "100 Halloween creatures in Stud style: skeleton and zombie animals, bats, crows and owls, black cats, spiders, wolves, werewolves and hellhounds, ghosts, pumpkin monsters, scarecrows, treants, demons and gargoyles, in solid bone white, pumpkin orange, night black and ghost teal with neon eyes, from a 1.6-stud rat to a 20-stud bone dragon. Every creature is rigged and animated (Idle, Walk, Fly and Attack).\nGreat for: Halloween events, horror and survival games, tower defense and RPG enemies, pets and mounts, haunted obbies and showcase games.\nList of Items:\n- Skeletons (13): skeleton horse, wolf, bird, fish, cat, rat, bat, snake, stag, bear, hound and boar, and a 20-stud bone dragon\n- Undead (12): zombie dog, cat, crow, horse, rat, bear, stag, boar and wolf, mummy cat and hound, plague rat\n- NightWings (14): bats (vampire, giant, fire, albino), crows and ravens, a three-eyed crow, barn, horned and night owls, vulture, death moth\n- Familiars (13): black, witch and hissing cats, spiders (",
-        "image": "https://tr.rbxcdn.com/180DAY-65ae411ab6b75a060abfce28b6479dee/420/420/Image/Png/noFilter",
+        "image": "img/editions/HalloweenAnimals-orange.webp",
         "url": "https://create.roblox.com/store/asset/113128875580410",
         "page": "halloween-creatures-pack-stud"
     },
@@ -319,7 +327,7 @@
         "price": 4.99,
         "count": 100,
         "description": "Build your own winter holiday village: 100 Stud style Christmas and winter props in solid festive red, pine green, snow white and gold, from a 2-stud ornament to a 30-stud town-square tree. Decorated and snowy pine trees, wrapped presents whose lids open, string lights, lamp posts and a walk-through light arch, tree ornaments, candy canes, cookies and a gingerbread house, sleds and sleighs, walk-in log cabins and a gift workshop with doors that open, modular log walls, snow hills, a snow fort and an igloo, winter market stalls and a chestnut stand, plus wreaths, a fireplace with stockings and a town clock whose hands turn. No characters, no text: just the place and its props.\nGreat for: Christmas and winter events, holiday obby, tycoon and simulator, roleplay towns, winter markets, showcase and hangout games.\nList of Items:\n- Trees (10): decorated Christmas tree with gifts, giant town-square tree with lights, white frosted tree, snowy pine, tall pine, small pine, snow-laden pine, potte",
-        "image": "https://tr.rbxcdn.com/180DAY-cce6c0191b136a7a8aa0247f4622b99d/420/420/Image/Png/noFilter",
+        "image": "img/editions/StudWinterHoliday-orange.webp",
         "url": "https://create.roblox.com/store/asset/129408589356158",
         "page": "winter-holiday-pack-stud"
     },
@@ -332,7 +340,7 @@
         "price": 4.99,
         "count": 100,
         "description": "100 Christmas and winter props built from voxel cubes on a grid in solid pine green, holly red, gold, snow white, ice blue and wood colours: decorated Christmas trees and snowy pines, snowy rocks, wrapped presents whose lids open, ornaments, string lights, lamps and lanterns, candy canes and sweets, a sleigh with separate runners, sleds, skis and skates, snow forts, ice and an igloo, log cabins with chimneys and opening doors, a gift shop stall, stockings, wreaths and a fireplace. No characters (no Santa, no snowmen): the winter place and its props only (candle and hearth flames and chimney smoke are listed as Roblox Fire and Smoke spots).\nGreat for: Christmas and winter events, holiday villages and markets, snowy maps, gift hunts, obbies, tycoons, simulators and roleplay games.\nList of Items:\n- Trees (10): PineTree, SnowPine, TallPine, SmallPine, XmasTree, TownTree, PottedPine, HollyBush, WinterBirch, SnowyStump\n- Rocks (6): SnowRock, SnowBoulder, RockCluster, FlatRock, RockPile, IcyR",
-        "image": "https://tr.rbxcdn.com/180DAY-8fc0ce7d98ea6ea534148de8946538d5/420/420/Image/Png/noFilter",
+        "image": "img/editions/VoxelWinterHoliday-orange.webp",
         "url": "https://create.roblox.com/store/asset/119541851791033",
         "page": "winter-holiday-pack-voxel"
     },
@@ -345,7 +353,7 @@
         "price": 4.99,
         "count": 100,
         "description": "Build a whole ancient Egyptian world: 100 studded assets from a tiny gold ankh to a 52-stud great pyramid: pyramids, the sphinx, obelisks, temple columns and gates, god statues, sarcophagi and tomb props, palm trees and oasis plants, market stalls, chariots and Nile boats, camels and desert creatures, and piles of treasure, true to scale for a 5-stud character.\nGreat for: adventure, tomb raider, obby, tycoon, roleplay, history, treasure hunt and desert exploration games.\nList of Items:\n- Monuments (10): great pyramid, sphinx, step pyramid, small pyramid, obelisk, broken obelisk, temple pylon gate, seated colossus, giant pharaoh head, mastaba tomb\n- Temple (12): lotus column, papyrus column, broken column, fallen column, temple gate, temple wall, ruined wall, temple stairs, altar, throne, shrine, dais\n- Statues (10): Anubis, Horus, Bastet, pharaoh, queen bust, ram sphinx, ankh statue, falcon statue, scarab statue, Sobek\n- Tomb (10): sarcophagus with opening lid, open stone sarcophagus, ",
-        "image": "https://tr.rbxcdn.com/180DAY-1e1019604511daa2d943b22a7cb9941b/420/420/Image/Png/noFilter",
+        "image": "img/editions/AncientEgypt-orange.webp",
         "url": "https://create.roblox.com/store/asset/87082564684924",
         "page": "egypt-asset-pack-stud"
     },
@@ -358,7 +366,7 @@
         "price": 4.99,
         "count": 100,
         "description": "Build a whole arcade hall: 100 studded arcade assets in bright red, blue, yellow and purple with lit pixel-art screens, from a tiny game token to a tall entrance arch: upright, retro, two- and four-player cabinets, sit-down and motorbike racers, a flight pod, dance, drum and guitar games, pinball tables with moving flippers, air hockey, foosball and pool, skee-ball, hoop shot, whack-a-mole, a coin pusher, a spinning prize wheel, claw cranes with dropping claws, capsule and gumball machines, token, change and ticket machines, a prize counter full of plush prizes, tickets and tokens, seating, a snack corner and floor and wall tiles, true to scale for a 5-stud character. Generic designs, brand-free, no text.\nGreat for: arcade, tycoon, hangout, mall, roleplay, minigame, party, obby and simulator games.\nList of Items:\n- Cabinets (14): upright cabinet, retro wood cabinet, two-player cabinet, four-player cabinet, kids mini cabinet, widescreen deluxe cabinet, cocktail table cabinet, sit-down r",
-        "image": "https://tr.rbxcdn.com/180DAY-43c31cdb8167b589337d5c84d70b537c/420/420/Image/Png/noFilter",
+        "image": "img/editions/StudArcade-orange.webp",
         "url": "https://create.roblox.com/store/asset/83066727493178",
         "page": "arcade-asset-pack-stud"
     },
@@ -371,7 +379,7 @@
         "price": 4.99,
         "count": 100,
         "description": "Build a whole obby or tower obby: 100 classic Stud-style obstacle-course assets in bright red, lime, blue, yellow and white with hazard-orange stripes, from a small trophy to a tall truss: floating pads and platforms, jump pads, trampolines, beams and stepping stones, kill bricks, spikes, lava and acid pools, a laser gate and a buzz saw, moving, lifting, falling, crushing, pushing, sliding, tilting and flipping platforms, spin bars, a pendulum hammer, rolling log and windmill, ladders, classic trusses, checkpoints and spawn pads, stairs, walls, and a finish line with podium, trophy, chest and win button, true to scale for a 5-stud character. Generic designs, brand-free, no text.\nGreat for: obby, tower obby, parkour, difficulty chart, speedrun, minigame, tycoon and simulator games.\nList of Items:\n- Platforms (12): square pad, big platform, tiny pad, wide pad, round pad, hex pad, cross pad, corner pad, L-shaped pad, ring pad, pad on a pillar, checker pad\n- Jumps (10): jump pad with a bou",
-        "image": "https://tr.rbxcdn.com/180DAY-afd1787dc4c1c8edb225e01e6c85c30d/420/420/Image/Png/noFilter",
+        "image": "img/editions/StudObby-orange.webp",
         "url": "https://create.roblox.com/store/asset/84043807536622",
         "page": "obby-asset-pack-stud"
     },
@@ -384,7 +392,7 @@
         "price": 4.99,
         "count": 100,
         "description": "100 sharp, blocky farm and ranch pieces covered in classic Roblox studs: farm animals and their babies, crops and growth stages, fruit trees, barns, silos and a working windmill, fences and gates, tractors and combines, produce crates and tools, from tiny chicks to a 28-stud silo. One texture, no outline. Rigged (Root, Head, Jaw, Tail, legs, wings, Door, Gate, Lid, Rotor and wheels) with shared Idle, Walk, Open, Spin and Swing animations.\n\nGreat for: farming and tycoon games, ranch and homestead sims, cozy village builders, pet and animal collectors, harvest events, dioramas.\n\nList of Items:\n- Animals (18): Cow, Bull, Pig, Sheep, Goat, Horse, Donkey, Chicken, Rooster, Duck, Goose, Turkey, Rabbit, Llama, Alpaca, Bee, Dog, Cat\n- Babies (7): Calf, Lamb, Piglet, Chick, Foal, Duckling, KidGoat\n- Crops (10): Wheat, Corn, Carrot, Pumpkin, Tomato, Potato, Cabbage, Sunflower, Strawberry, GrapeVine\n- Stages (8): Seedling, Sprout, WheatYoung, CornYoung, PumpkinVine, TomatoYoung, CarrotTops, SoilP",
-        "image": "https://tr.rbxcdn.com/180DAY-8f58fd066ea9671bca75e56edff3cbc4/420/420/Image/Png/noFilter",
+        "image": "img/editions/StudFarm-orange.webp",
         "url": "https://create.roblox.com/store/asset/86876961631315",
         "page": "studded-farm"
     },
@@ -397,7 +405,7 @@
         "price": 4.99,
         "count": 100,
         "description": "100 sharp, blocky studded medieval-fantasy weapons, armour, shields, siege engines and forge props in classic Roblox stud style, 4 to 24 studs, true scale for a 5-stud character.\nGreat for: RPG, battle, sword-fighting, tower defense, tycoon, obby and survival games.\nList of Items:\n- Swords (12): ShortSword, LongSword, BroadSword, Katana, Scimitar, Rapier, Claymore, FlameBlade, IceBlade, CrystalBlade, BoneSword, DarkBlade\n- Daggers (5): Dagger, Dirk, Kris, BoneDagger, GoldDagger\n- Axes (9): BattleAxe, DoubleAxe, GreatAxe, HandAxe, Tomahawk, DwarfAxe, GoldAxe, CrystalAxe, BoneAxe\n- Hammers (9): Mace, SpikeMace, Morningstar, Flail, WarHammer, Maul, GoldMace, CrystalHammer, Club\n- Polearms (11): Spear, Pike, Halberd, Glaive, Trident, Scythe, Naginata, Lance, Partisan, Poleaxe, BoneSpear\n- Ranged (12): LongBow, ShortBow, RecurveBow, GoldBow, CrystalBow, BoneBow, CrossBow, HeavyXbow, Sling, Quiver, Arrows, Javelin\n- Magic (9): CrystalStaff, FireStaff, IceStaff, WoodStaff, GoldScepter, Wand, ",
-        "image": "https://tr.rbxcdn.com/180DAY-744a67ff93f1b04743c334b4225088d3/420/420/Image/Png/noFilter",
+        "image": "img/editions/StudWeapons-orange.webp",
         "url": "https://create.roblox.com/store/asset/130841100035581",
         "page": "studded-weapons"
     },
@@ -410,7 +418,7 @@
         "price": 4.99,
         "count": 100,
         "description": "Build a whole factory tycoon: 100 studded tycoon pieces in solid red, blue, yellow and steel grey, from a 2-stud traffic cone to a 16-stud wall. Droppers drop their products onto the belt, conveyor belts really run (the cleats move and the products ride along), upgraders stamp, scan, spray and spin over the belt, and collectors, sell pads and vaults turn it all into cash. Buy buttons press in, gates open, machines pump and turn, and walls, signs with pixel icons and props finish the factory. Every piece fits one tycoon grid: belts are 4 studs wide with their top at 2 studs, and the droppers and upgraders straddle them. Blank, brand-free, no text.\nGreat for: tycoon, factory, idle and incremental, simulator, mining, money, obby-tycoon and roleplay games.\nList of Items:\n- Droppers (10): basic, tall with ladder, twin, wall-mounted, ore funnel, mega with pump piston, pipe-fed, round tank, crystal gem, gold bar droppers\n- Conveyors (10): 4-stud, 8-stud, 16-stud, wide belts, end stop, corner,",
-        "image": "https://tr.rbxcdn.com/180DAY-847b774411faf170a75455996690d74b/420/420/Image/Png/noFilter",
+        "image": "img/editions/StudTycoon-orange.webp",
         "url": "https://create.roblox.com/store/asset/73171700856868",
         "page": "factory-tycoon-pack-stud"
     },
@@ -423,7 +431,7 @@
         "price": 4.99,
         "count": 100,
         "description": "Build your own haunted hotel: 100 studded hotel pieces in solid deep red, dusty teal, dark wood and candle yellow, from a 2-stud key to a 12-stud hall wall. Every door swings open, wardrobes and lockers open so players can hide inside, drawers slide out and traps drop, rise and swing. Put hall walls, doorways and floors together into endless corridors. No characters, no text: just the place.\nGreat for: hotel horror, escape and puzzle, hide and seek, haunted house, mystery and obby games.\nList of Items:\n- Doors (10): wood, double, padlocked, secret bookcase, elevator\n- Wardrobes (10) and Lockers (10)\n- Furniture (10): dresser, desk, vanity, sofa, bookshelf\n- Lights (10): chandelier, candelabra, lantern, fireplace\n- Keys (10): master, key card, padlock, lock box\n- Hallways (10): wall, doorway, corner, stairs\n- Hiding Spots (10): bed, closet, trunk, vent, crate\n- Traps (10): spike pit, trap door, pendulum blade, crusher\n- Props (10): grandfather clock, old mirror, flashlight",
-        "image": "https://tr.rbxcdn.com/180DAY-cea7c10f479c72f896a469dbf4d49a95/420/420/Image/Png/noFilter",
+        "image": "img/editions/StudHorror-orange.webp",
         "url": "https://create.roblox.com/store/asset/122767529607134",
         "page": "horror-hotel-asset-pack-stud"
     },
@@ -436,7 +444,7 @@
         "price": 4.99,
         "count": 100,
         "description": "Build your own wizard school: 100 studded magic props in solid royal purple, midnight blue, gold and bright crystal cyan, from a 2-stud wand to a 34-stud mage tower. Wands and staffs with crystal, star and moon heads, spellbooks, scrolls and a lectern whose page turns, bubbling cauldrons whose ladle stirs, glowing crystal clusters, potions in every shape, rune altars and a portal gate with a spinning rune ring, dorm and study furniture, tower walls, doors, roofs and stairs to build the school itself, and magic trees, mushrooms and flowers for its grounds. No characters, no text: just the place and its props.\nGreat for: wizard school, magic and fantasy RPG, potion brewing and simulator, tycoon, obby, roleplay and adventure games.\nList of Items:\n- Wands (10): crystal, star, moon, ruby, royal orb, oak, twisted, frost, ebony, rune wands\n- Staffs (10): crystal, orb (the orb spins), moon, star, gold sceptre, frost, root, twin-gem, rune, lantern crook staffs\n- Spellbooks (10): spellbook, open",
-        "image": "https://tr.rbxcdn.com/180DAY-1bfd18d0d96494fa6713bbcdb65f540b/420/420/Image/Png/noFilter",
+        "image": "img/editions/StudMagic-orange.webp",
         "url": "https://create.roblox.com/store/asset/94701293420457",
         "page": "magic-asset-pack-stud"
     },
@@ -449,7 +457,7 @@
         "price": 4.99,
         "count": 100,
         "description": "Build your own frontier town: 100 chunky Stud pieces in solid desert tan, barn red, weathered wood and brass, from a 2-stud derringer to a mesa. Walk into the general store, sheriff's office, bank and saloon through doors that really open, push through swinging batwing doors, and run a steam train whose wheels and side rods turn. Wagons roll on turning spoked wheels and every gun reloads and fires. No characters, no animals, no text: just the place.\nGreat for: train survival, wild west roleplay, cowboy, gold rush and train games and desert towns.\nList of Items:\n- Buildings (10): general store, sheriff's office, bank, church, stable, water tower\n- Saloon (10): saloon, bar counter, card table, cash register\n- Train (10): locomotive, box car, caboose, handcar, track\n- Wagons (10): covered wagon, stagecoach, chuck wagon, mine cart\n- Weapons (10): revolver, rifle, shotgun, Gatling gun, cannon, bowie knife\n- Barrels, Fences, Cacti, Rocks and Props (10 each)",
-        "image": "https://tr.rbxcdn.com/180DAY-8a3317a489aff6dda3f2b8cd5dee3efa/420/420/Image/Png/noFilter",
+        "image": "img/editions/StudWestern-orange.webp",
         "url": "https://create.roblox.com/store/asset/124770653993626",
         "page": "western-asset-pack-stud"
     },
@@ -462,7 +470,7 @@
         "price": 4.99,
         "count": 100,
         "description": "Build your own pirate cove: 100 chunky Stud pirate pieces in solid ocean blue, ship brown, sail cream and treasure gold, from a 2-stud goblet to a 55-stud galleon. Sail a three-masted galleon, a frigate, a black-sailed brigantine or a sloop with walkable decks, castles, gun ports and a helm wheel that turns, row rowboats and longboats whose oars move, and fire cannons that kick, recoil on their turning wheels and run out again. Open treasure chests full of gold, coins and gems, arm your crew with cutlasses and flintlocks built from their working parts, and build the harbour with piers, a dock crane, barrels and kegs, waving Jolly Rogers, palm-fringed islands and walk-in huts, a tavern and a storehouse with doors that open. No characters, no text: just the place and its props.\nGreat for: pirate and sea adventure games, ship battles, treasure hunts, island survival, tropical roleplay, obbies, tycoons, simulators and showcases.\nList of Items:\n- Ships (10): three-masted galleon (the helm t",
-        "image": "https://tr.rbxcdn.com/180DAY-991dc4694d8a99e91175accfcfc023e5/420/420/Image/Png/noFilter",
+        "image": "img/editions/StudPirates-orange.webp",
         "url": "https://create.roblox.com/store/asset/136092644871265",
         "page": "pirate-asset-pack-stud"
     },
@@ -475,7 +483,7 @@
         "price": 4.99,
         "count": 100,
         "description": "Build your own mining simulator: 100 chunky Stud pieces in solid stone grey, ore orange, gem blue and hazard yellow, from a 2-stud power drill to a towering headframe. Break open copper, iron, gold, coal and gem ore nodes, grow blue, amber, magma and ice crystals, and upgrade through ten pickaxes from wood to mega. Drills, cutter heads and the tunnel borer really spin, mine carts roll on 3-stud track and tip their ore, and the jaw crusher, belt conveyor, trommel, shaker screen, cage elevator, winch, excavator and haul truck all move. Lay track with curves, a switch, a turntable and a trestle bridge, prop up tunnels with timber and steel, and fill the caves with boulders, stalagmites and basalt columns. No characters, no animals, no text: just the mine.\nGreat for: mining simulators, tycoons and idle games, cave and dungeon maps, gem and gold rush games, minecart rides, obbies, RPG mines and showcases.\nList of Items:\n- Ores (10): copper ore node, iron ore node, gold ore node, coal node, ",
-        "image": "https://tr.rbxcdn.com/180DAY-9b205d05a549a8aaca130fd9996061ec/420/420/Image/Png/noFilter",
+        "image": "img/editions/StudMining-orange.webp",
         "url": "https://create.roblox.com/store/asset/91066207857172",
         "page": "mining-asset-pack-stud"
     },
@@ -488,7 +496,7 @@
         "price": 4.99,
         "count": 100,
         "description": "100 chunky pixel-art voxel medieval castle and kingdom models in an original flat-colour style: castle walls, towers, gates, drawbridges and moat pieces on a 4-stud grid, dungeon cells, a village with houses, tavern, smithy, windmill and chapel, siege engines and defences, swords, shields and helmets, throne room furniture, kings, knights and wizards, horses and dragons, and huge pieces up to a 36-stud castle and a 25-stud dragon. Full 3D sculpts, bright flat colours only, no glow, no text.\nGreat for: medieval and kingdom RPGs, castle tycoons, siege and tower defense games, fantasy adventures, dragon and knight roleplay, obbies and map building.\nList of Items:\n- Walls (10): WallStraight, WallCorner, WallArch, WallWindow, WallBroken, Hoarding, WallEnd, Battlement, StairsStone, StairsSpiral\n- Towers (8): TowerRound, TowerSquare, TowerCone, Turret, Watchtower, TowerRuin, Keep, Bastion\n- Gate (8): GateHouse, Drawbridge, Portcullis, WoodGate, Barbican, StoneBridge, MoatStraight, MoatCorner\n",
-        "image": "https://tr.rbxcdn.com/180DAY-01fbf4b35a329fecba3e4756c914b33d/420/420/Image/Png/noFilter",
+        "image": "img/editions/VoxelCastle-orange.webp",
         "url": "https://create.roblox.com/store/asset/117908270080093",
         "page": "voxel-castle"
     },
@@ -501,7 +509,7 @@
         "price": 4.99,
         "count": 100,
         "description": "100 chunky pixel-art voxel food and drink models in an original flat-colour style: fruit, vegetables, bread and pastries, sweets and cakes, burgers, pizza, sushi, noodles, meats, dairy, drinks, kitchenware and big display pieces such as a food truck, food cart, fruit and bakery stalls, a tall cake and a giant burger. Full 3D sculpts with round things round, no brands or text.\nGreat for: restaurant, cooking and tycoon games, bakery and cafe sims, survival and sandbox crafting, shops, markets, fairs and simulators.\nList of Items:\n- Fruit (8): Apple, Strawberry, Banana, Pineapple, WatermelonSlice, Cherries, Grapes, Orange\n- Veg (8): Pumpkin, Corn, Carrot, Broccoli, Tomato, Mushroom, Eggplant, Chili\n- Bakery (8): Croissant, Baguette, Pretzel, BreadLoaf, Pancakes, Waffle, Bagel, CinnamonRoll\n- Sweets (10): Donut, Cupcake, IceCreamCone, Lollipop, Cookie, Macaron, CandyCane, GummyBear, Popsicle, ChocolateBar\n- Desserts (6): BirthdayCake, CakeSlice, ApplePie, FruitTart, ChocoCake, Sundae\n- Fas",
-        "image": "https://tr.rbxcdn.com/180DAY-b4e2c19ad9fb1e9e03866a1cb6ffba82/420/420/Image/Png/noFilter",
+        "image": "img/editions/VoxelFood-orange.webp",
         "url": "https://create.roblox.com/store/asset/75064402327086",
         "page": "voxel-food"
     },
@@ -514,7 +522,7 @@
         "price": 4.99,
         "count": 100,
         "description": "Voxel Nature: 100 blocky pixel-art nature assets for Roblox worlds: many tree species, bushes, flowers, ferns, grass, mushrooms, crops, cacti, rocks, ore veins, logs, ponds, waterfalls, 32-stud terrain tiles and huge landmarks up to 40 studs tall.\nGreat for: survival and exploration games, farming and tycoon worlds, obbies, RPG and adventure maps, building and landscaping games.\nList of Items:\n- Trees (16): OakTree, BirchTree, PineTree, PalmTree, CherryTree, WillowTree, BaobabTree, SpruceTree, AutumnTree, CoconutPalm, AppleTree, AcaciaTree, SnowPine, DeadTree, BambooClump, Sapling\n- Bushes (8): RoundBush, BerryBush, FlowerBush, HollyBush, Hedge, DryBush, SnowBush, LeafPile\n- Flowers (10): Sunflower, Daisy, Tulip, Rose, Lavender, Poppy, Bluebell, Dandelion, Orchid, FlowerPatch\n- Plants (12): TallGrass, FernLarge, Cactus, SaguaroCactus, CornStalk, WheatPatch, ReedClump, Cattails, HangingVine, LilyPad, GrassTuft, FernSmall\n- Mushrooms (7): RedShroom, BrownShroom, ShroomCluster, TallShroom",
-        "image": "https://tr.rbxcdn.com/180DAY-e93cbad39634af2ed5327b905dd39fcf/420/420/Image/Png/noFilter",
+        "image": "img/editions/VoxelNature-orange.webp",
         "url": "https://create.roblox.com/store/asset/82106977593912",
         "page": "voxel-nature"
     },
@@ -527,7 +535,7 @@
         "price": 4.99,
         "count": 100,
         "description": "Build a whole arcade hall from voxels: 100 arcade assets sculpted from cubes on a grid in solid red, blue, yellow and purple with lit pixel-art screens, from a tiny game token to a 14-stud entrance arch. Six claw machines have working claws (the bridge slides front and back, the carriage left and right, the cable drops the claw and four prongs open and grip, joystick included), plus upright, twin and four-player cabinets, racers, a flight pod, a dance machine, pinball tables with moving flippers, air hockey, skill games with a spinning prize wheel, coin pusher and hammer strike, prize counters full of toys, tickets and tokens, seating, a snack corner, lights and arcade props. Generic designs, brand-free, no text.\nGreat for: arcade, tycoon, hangout, mall, roleplay, minigame, party, obby and simulator games.\nList of Items:\n- Cabinets (12): upright cabinet, two-player cabinet, four-player cabinet, retro wood cabinet, widescreen deluxe cabinet, kids mini cabinet, cocktail table cabinet, si",
-        "image": "https://tr.rbxcdn.com/180DAY-951070f1e69645de1e0e7c637cd240f3/420/420/Image/Png/noFilter",
+        "image": "img/editions/VoxelArcade-orange.webp",
         "url": "https://create.roblox.com/store/asset/85608961368684",
         "page": "arcade-asset-pack-voxel"
     },
@@ -540,7 +548,7 @@
         "price": 4.99,
         "count": 100,
         "description": "Fill your candy world: 100 studded candy and sweets assets in bright candy-shop colours (bubblegum pink, cherry red, lemon, lime, sky and grape on chocolate, cookie and caramel browns), from a small wrapped candy to a 14-stud candy cane arch: lollipops, hard candy, gummies, chocolates, bakery treats, ice cream, cakes, cotton candy and gumballs, candy jars and gift boxes with lids that open, coins, gems and candy tools as loot, and a whole candy shop with a gumball machine whose crank turns, a spinning cotton candy machine, a revolving carousel, a mixer, a counter with a cash drawer, a candy cart with rolling wheels and a kiosk with a roll-up shutter, plus lollipop trees, gumdrop bushes and candy lamps, true to scale for a 5-stud character. Generic designs, brand-free, no text.\nGreat for: candy simulators and tycoons, collectathons and obbies, candy shop roleplay, birthday and dessert worlds, loot drops and pickups.\nList of Items:\n- Lollipops (8): swirl lollipop, heart lollipop, star lo",
-        "image": "https://tr.rbxcdn.com/180DAY-7fb4b3b4b993f0d613d2838b3899b0de/420/420/Image/Png/noFilter",
+        "image": "img/editions/CandyPack-orange.webp",
         "url": "https://create.roblox.com/store/asset/97139789008929",
         "page": "candy-asset-pack-stud"
     },
@@ -553,7 +561,7 @@
         "price": 4.99,
         "count": 100,
         "description": "100 ancient Egypt desert assets built from voxel cubes in solid sandstone, lapis blue, gold and palm green: pyramids, obelisks and a pylon gate with opening doors, temple columns and walls inlaid with picture-glyphs, carved statues, a tomb with opening sarcophagi, traps and levers, pharaoh treasure, a busy market, Nile boats with swaying sails and rowing oars, palms and an oasis, sandstone terrain and everyday props (torch and brazier flames listed as Roblox Fire spots).\nGreat for: Egypt and desert adventure games, pyramid obbies, tomb raiders, treasure hunts, tycoons and RPG towns.\nList of Items:\n- Monuments (10): GreatPyramid, StepPyramid, BentPyramid, SmallPyramid, Obelisk, BrokenObelisk, Mastaba, PylonGate, SunAltar, Stele\n- Temple (10): LotusColumn, PapyrusColumn, BrokenColumn, TempleWall, Doorway, Shrine, OfferingTable, Brazier, TempleStairs, SacredPool\n- Statues (10): SphinxStatue, ColossusHead, PharaohBust, JackalStatue, CatStatue, FalconStatue, ScarabStatue, CobraStatue, AnkhS",
-        "image": "https://tr.rbxcdn.com/180DAY-c9de17efd11401203f029db6903abf19/420/420/Image/Png/noFilter",
+        "image": "img/editions/VoxelEgypt-orange.webp",
         "url": "https://create.roblox.com/store/asset/123553262366767",
         "page": "egypt-asset-pack-voxel"
     },
@@ -563,10 +571,13 @@
         "price": 0,
         "count": 10,
         "description": "Classic forest models in old-school Roblox style: chunky blocks with studded surfaces and classic colours. A free starter set of trees, stumps, bushes and mossy rocks for your retro map.\n\nGreat for: classic obbies, retro roleplay maps, adventure and survival games, hangouts and showcases.\n\nList of Items:\n- Trees (5): Oak Tree, Pine Tree, Birch Tree, Autumn Tree, Dead Tree\n- Stumps & Logs (2): Mossy Stump, Fallen Log\n- Bushes & Plants (2): Berry Bush, Mushroom Patch\n- Rocks (1): Mossy Forest Rock\n\nSetup: move the \"Stud Materials (move into MaterialService)\" folder into MaterialService so the studs show.",
-        "image": "https://tr.rbxcdn.com/180DAY-37fb688484be5916ed6b611e289829d8/420/420/Image/Png/noFilter",
+        "image": "img/editions/ClassicForestFoliageFree-green.webp",
         "url": "https://create.roblox.com/store/asset/105102876021638",
         "page": "studded-forest-and-foliage-pack-free-starter-stu",
-        "tags": []
+        "tags": [
+            "Stud"
+        ],
+        "fullPack": "ClassicForestFoliageFull"
     },
     {
         "slug": "MedievalWeaponsStudFree",
@@ -574,10 +585,12 @@
         "price": 0,
         "count": 10,
         "description": "Classic blocky medieval weapons in old-school Roblox stud style, ready to use as tools.\n\nGreat for: medieval RPGs, castle sieges, knight battles, fighting games and adventure obbies.\n\nList of Items:\n- Axes (3): Battle Axe, Double Axe, Hand Axe\n- Maces (2): Spiked Mace, Flanged Mace\n- Hammers (2): War Hammer, Great Hammer\n- Shields (3): Kite Shield, Heater Shield, Round Buckler\n\nSetup: move the \"Stud Materials (move into MaterialService)\" folder into MaterialService so the studs show.",
-        "image": "https://tr.rbxcdn.com/180DAY-d88a7109180d8aa4007e0f06666b0297/420/420/Image/Png/noFilter",
+        "image": "img/editions/MedievalWeaponsStudFree-green.webp",
         "url": "https://create.roblox.com/store/asset/73589960106066",
         "page": "studded-medieval-weapons-pack",
-        "tags": []
+        "tags": [
+            "Stud"
+        ]
     },
     {
         "slug": "ClassicRockOreCaveFree",
@@ -585,10 +598,13 @@
         "price": 0,
         "count": 10,
         "description": "Classic studded rock, ore and cave models in the old Roblox style. Blocky boulders, cave pieces and shiny ore nodes, ready to drop into your map.\n\nGreat for: mining simulators, tycoons, obbies, adventure games, cave maps and classic-style hangouts.\n\nList of Items:\nRocks & Stones (3): Jagged Boulder, Mossy Stone, Geode Boulder\nCave (3): Basalt Columns, Stalagmites, Cave Arch\nOres & Crystals (4): Iron Ore Node, Gold Ore Node, Diamond Ore Node, Amethyst Crystal Cluster\n\nSetup: move the \"Stud Materials (move into MaterialService)\" folder into MaterialService so the studs show.",
-        "image": "https://tr.rbxcdn.com/180DAY-295fda7aa876a737134843034e182331/420/420/Image/Png/noFilter",
+        "image": "img/editions/ClassicRockOreCaveFree-green.webp",
         "url": "https://create.roblox.com/store/asset/123929922656242",
         "page": "studded-rock-ore-and-cave-free",
-        "tags": []
+        "tags": [
+            "Stud"
+        ],
+        "fullPack": "ClassicRockOreCaveFull"
     },
     {
         "slug": "ClassicToolsWeaponsFree",
@@ -596,10 +612,12 @@
         "price": 0,
         "count": 10,
         "description": "Classic Roblox style studded tools and weapons, ready to equip. Every model is a real Tool with a Handle, welded together and non-colliding. The bow has a working RodConstraint bowstring you can pull back.\n\nGreat for: Simulators, RPGs, Adventure, Survival, Tycoons, Obbies, Classic and Retro games\n\nList of Items:\nSwords (2): Classic Sword, Katana\nAxes and Hammers (2): Battle Axe, Warhammer\nRanged and Polearms (2): Bow with Arrow, Spear\nTools (3): Pickaxe, Shovel, Fishing Rod\nUtility (1): Lantern\n\nSetup: move the \"Stud Materials (move into MaterialService)\" folder into MaterialService so the studs show.",
-        "image": "https://tr.rbxcdn.com/180DAY-ac11570d7a68c5acb526b3f18f8f4949/420/420/Image/Png/noFilter",
+        "image": "img/editions/ClassicToolsWeaponsFree-green.webp",
         "url": "https://create.roblox.com/store/asset/115716343464857",
         "page": "studded-tools-and-weapons-free",
-        "tags": []
+        "tags": [
+            "Stud"
+        ]
     },
     {
         "slug": "ClassicDungeonRuinsFree",
@@ -607,10 +625,13 @@
         "price": 0,
         "count": 10,
         "description": "A free starter pack of classic studded dungeon and ancient ruins props in the old Roblox style. Blocky, chunky and ready to drop into your map.\n\nGreat for: dungeon crawlers, adventure games, obbies, RPGs, castle and fantasy maps.\n\nList of Items:\n- Ruins (2): Cracked Stone Pillar, Ruined Arch\n- Dungeon (4): Iron Bar Cell, Hanging Cage, Dungeon Door, Floor Spike Trap\n- Treasure & Lighting (2): Treasure Chest, Brazier\n- Ancient (2): Stone Altar, Sarcophagus\n\nSetup: move the \"Stud Materials (move into MaterialService)\" folder into MaterialService so the studs show.",
-        "image": "https://tr.rbxcdn.com/180DAY-4f51c9a1410c4e3c90ce35911682ce62/420/420/Image/Png/noFilter",
+        "image": "img/editions/ClassicDungeonRuinsFree-green.webp",
         "url": "https://create.roblox.com/store/asset/88000203687597",
         "page": "studded-dungeon-and-ruins-free",
-        "tags": []
+        "tags": [
+            "Stud"
+        ],
+        "fullPack": "ClassicDungeonRuinsFull"
     },
     {
         "slug": "ClassicDesertOasisFree",
@@ -618,10 +639,13 @@
         "price": 0,
         "count": 10,
         "description": "A free starter pack of 10 classic studded desert and oasis models in the old Roblox style. Blocky sandstone ruins, cacti, palms and camp props, ready to drop into your map.\n\nGreat for: desert adventure games, obby maps, treasure hunts, roleplay towns, tycoons and survival games.\n\nList of Items:\nStructures (4): Sandstone Pyramid, Carved Obelisk, Ruined Sandstone Pillar, Sandstone Arch\nPlants (3): Saguaro Cactus, Barrel Cactus, Desert Palm Tree\nProps (3): Nomad Tent, Clay Pottery Jar, Desert Campfire\n\nSetup: move the \"Stud Materials (move into MaterialService)\" folder into MaterialService so the studs show.",
-        "image": "https://tr.rbxcdn.com/180DAY-0de168c61bcc25e5cbaa150ba576e2e1/420/420/Image/Png/noFilter",
+        "image": "img/editions/ClassicDesertOasisFree-green.webp",
         "url": "https://create.roblox.com/store/asset/95873846440393",
         "page": "studded-desert-and-oasis-free",
-        "tags": []
+        "tags": [
+            "Stud"
+        ],
+        "fullPack": "ClassicDesertOasisFull"
     },
     {
         "slug": "ClassicWinterBiomeFree",
@@ -629,10 +653,13 @@
         "price": 0,
         "count": 10,
         "description": "A free classic studded winter starter pack in the old Roblox style. Sharp blocky models with real Stud materials: a snowy pine, a frozen dead tree, an igloo, a cozy log cabin, a campfire, a sled, a snowman, ice spikes, a snowy fence and a winter lantern.\n\nGreat for: winter obbies, survival games, Christmas maps, roleplay towns, adventure and tycoon games.\n\nList of Items:\n- Trees (2): Snowy Pine Tree, Frozen Dead Tree\n- Buildings (2): Igloo, Log Cabin\n- Nature (1): Ice Spike Cluster\n- Props (5): Campfire, Wooden Sled, Snowman, Snowy Fence, Winter Lantern\n\nSetup: move the \"Stud Materials (move into MaterialService)\" folder into MaterialService so the studs show.",
-        "image": "https://tr.rbxcdn.com/180DAY-5cb5177785fe19476a2e650b12051a24/420/420/Image/Png/noFilter",
+        "image": "img/editions/ClassicWinterBiomeFree-green.webp",
         "url": "https://create.roblox.com/store/asset/87630241506975",
         "page": "studded-winter-and-snow-free",
-        "tags": []
+        "tags": [
+            "Stud"
+        ],
+        "fullPack": "ClassicWinterBiomeFull"
     },
     {
         "slug": "ClassicObbySimulatorFree",
@@ -640,10 +667,13 @@
         "price": 0,
         "count": 10,
         "description": "Classic studded obby and simulator props in the old-school Roblox style. Sharp blocks, classic colours and real stud materials.\n\nGreat for: obby games, simulator games, tycoons, hangout games and classic-style maps.\n\nList of Items:\n- Obby Parts (6): Checkpoint Pad, Jump Pad, Speed Pad, Climbing Ladder, Spinning Bar Obstacle, Finish Arch\n- Simulator Props (4): Trophy Pedestal, Reward Chest, Shop Booth, Portal Frame\n\nSetup: move the \"Stud Materials (move into MaterialService)\" folder into MaterialService so the studs show.",
-        "image": "https://tr.rbxcdn.com/180DAY-60cfd38901d7ad2cbae922c389856c0b/420/420/Image/Png/noFilter",
+        "image": "img/editions/ClassicObbySimulatorFree-green.webp",
         "url": "https://create.roblox.com/store/asset/137951531198271",
         "page": "studded-obby-and-simulator-free",
-        "tags": []
+        "tags": [
+            "Stud"
+        ],
+        "fullPack": "ClassicObbySimulatorFull"
     },
     {
         "slug": "CombatTrainingFree",
@@ -651,10 +681,12 @@
         "price": 0,
         "count": 10,
         "description": "A free classic stud style combat training set, built from blocky Roblox parts with Stud Materials. Set up a practice yard with a dummy, archery target, weapon rack and ready-to-use training tools.\n\nGreat for: combat games, sword fighting games, RPGs, training camps, battlegrounds, medieval and obby lobbies.\n\nList of Items:\nTraining Props (7): Practice Dummy, Archery Target, Weapon Rack with swords and shields, Barrier Post, Barrier Fence, Training Crate, Sparring Mat\nTraining Tools (3): Training Sword, Training Shield, Training Bow (animated RodConstraint string)\n\nSetup: move the \"Stud Materials (move into MaterialService)\" folder into MaterialService so the studs show.",
-        "image": "https://tr.rbxcdn.com/180DAY-34d4382a2d4ecf489f6ba5760b051cd6/420/420/Image/Png/noFilter",
+        "image": "img/editions/CombatTrainingFree-green.webp",
         "url": "https://create.roblox.com/store/asset/135305892789048",
         "page": "studded-combat-training-pack",
-        "tags": []
+        "tags": [
+            "Stud"
+        ]
     },
     {
         "slug": "ClassicPirateHarborFree",
@@ -662,10 +694,13 @@
         "price": 0,
         "count": 10,
         "description": "Classic studded pirate and harbor props built from sharp Block and Wedge parts with real Roblox Stud Materials. Hollow containers, separate lids and oars, no z-fighting, ready to drop into your game.\n\nGreat for: pirate games, island tycoons, treasure hunts, obbies, harbor towns, roleplay and adventure maps.\n\nList of Items:\n- Wooden Dock Section\n- Pier Piling Cluster\n- Ship Cannon on Carriage\n- Iron Anchor\n- Ship Wheel\n- Treasure Chest (hollow, separate lid)\n- Gold Coin Pile\n- Wooden Cargo Crate (hollow, separate lid)\n- Palm Tree\n- Rowboat (hollow, separate oars)\n\nSetup: move the \"Stud Materials (move into MaterialService)\" folder into MaterialService so the studs show.",
-        "image": "https://tr.rbxcdn.com/180DAY-9a5c491d865b2ddc9f6dea2c5ee2ca1a/420/420/Image/Png/noFilter",
+        "image": "img/editions/ClassicPirateHarborFree-green.webp",
         "url": "https://create.roblox.com/store/asset/75190686403798",
         "page": "studded-pirate-and-harbor-free",
-        "tags": []
+        "tags": [
+            "Stud"
+        ],
+        "fullPack": "ClassicPirateHarborFull"
     },
     {
         "slug": "ClassicForestFoliageFull",
@@ -673,10 +708,12 @@
         "price": 4.99,
         "count": 100,
         "description": "Classic stud trees & foliage pack with tons of diversity: oaks, pines, birches, willows, palms, autumn trees, dead trees, mossy stumps, fallen logs, bushes, ferns, wildflower patches, mushrooms, vines, hedges, berry shrubs, bamboo stalks, clover patches, forest rocks with moss.\n\nComplete 100-model paid collection. Built from classic Roblox parts with native stud surfaces, zero z-fighting, and ready-to-use welds & collisions.\n\nGreat for: obby, simulator, RPG, tycoon, and classic Roblox games.\n\nList of Items:\n- Weeping Willow\n- Palm Tree\n- Bamboo Cluster\n- Fern Clump\n- Wildflower Patch\n- Hedge Wall\n- Clover Patch\n- Vine Arch\n- Giant Toadstool\n- Tall Spruce\n- Cherry Blossom Tree\n- Apple Tree\n- Young Sapling\n- Hollow Tree Trunk\n- Tall Grass Tuft\n- Rose Bush\n- Cattail Reeds\n- Mossy Stepping Stones\n- Boxwood Topiary\n- Cypress Tree\n- Red Maple Tree\n- Snowy Fir Tree\n- Savanna Acacia Tree\n- Sunflower Cluster\n- Lily Pad Pond\n- Bramble Thicket\n- Tulip Garden Bed\n- Firewood Log Pile\n- Ivy Ruin Pil",
-        "image": "https://tr.rbxcdn.com/180DAY-c4915c98cf76bdb5328b6f95cc6c9ccc/420/420/Image/Png/noFilter",
+        "image": "img/editions/ClassicForestFoliageFull-orange.webp",
         "url": "https://create.roblox.com/store/asset/97689713026500",
         "page": "studded-forest-100-models",
-        "tags": []
+        "tags": [
+            "Stud"
+        ]
     },
     {
         "slug": "ClassicMedievalCastleFull",
@@ -684,10 +721,12 @@
         "price": 4.99,
         "count": 100,
         "description": "Classic stud medieval castle & village pack: stone watchtowers, battlements, crenellated walls, castle gates, drawbridges, timber cottages, market stalls, stone wells, banners, wall torches, wooden barrels, supply carts, lampposts, stone bridges, weapon racks.\n\nComplete 100-model paid collection. Built from classic Roblox parts with Stud Materials, zero z-fighting, and ready-to-use welds & collisions.\n\nGreat for: obby, simulator, RPG, tycoon, and classic Roblox games.\n\nList of Items:\n- Stone Watchtower\n- Crenellated Castle Wall\n- Castle Gatehouse\n- Wooden Drawbridge\n- Timber Cottage\n- Striped Market Stall\n- Stone Village Well\n- Wall Torch\n- Iron Banded Barrel\n- Supply Cart\n- Iron Lamppost\n- Stone Arch Bridge\n- Weapon Rack\n- Heraldic Banner Pole\n- Blacksmith Anvil\n- Royal Throne\n- Archery Target\n- Siege Catapult\n- Knight Guard Tent\n- Treasure Chest\n- Spiked Mace\n- Knight Kite Shield\n- Wooden Crossbow\n- Halberd\n- Wooden Pillory Stocks\n- Stone Courtyard Fountain\n- Straw Training Dummy\n- B",
-        "image": "https://tr.rbxcdn.com/180DAY-ca0c585723a5028cb9c01b4cd44811fd/420/420/Image/Png/noFilter",
+        "image": "img/editions/ClassicMedievalCastleFull-orange.webp",
         "url": "https://create.roblox.com/store/asset/117638211676166",
         "page": "studded-medieval-castle-full",
-        "tags": []
+        "tags": [
+            "Stud"
+        ]
     },
     {
         "slug": "ClassicDungeonRuinsFull",
@@ -695,10 +734,12 @@
         "price": 4.99,
         "count": 100,
         "description": "Classic stud dungeon & ancient ruins pack: cracked stone pillars, ruined arches, iron bar cells, hanging cages, dungeon doors, treasure chests, stone altars, floor spike traps, braziers, wall sconces, ancient obelisks, mossy rubble, sarcophagi, dungeon crates.\n\nComplete 100-model paid collection. Built from classic Roblox parts with Stud Materials, zero z-fighting, and ready-to-use welds & collisions.\n\nGreat for: obby, simulator, RPG, tycoon, and classic Roblox games.\n\nList of Items:\n- Wall Sconce\n- Ancient Obelisk\n- Mossy Rubble Pile\n- Dungeon Crate\n- Stone Well\n- Collapsed Wall Section\n- Dungeon Weapon Rack\n- Fallen Column\n- Stone Throne\n- Portcullis Gate\n- Crumbling Stone Staircase\n- Floor Lever Switch\n- Ancient Rune Tablet\n- Prison Cell Cot\n- Stone Gargoyle Statue\n- Iron-Bound Barrel\n- Dungeon Key\n- Dungeon Hand Torch\n- Pressure Plate Trap\n- Iron Candelabra Stand\n- Ancient Stone Fountain\n- Stone Guardian Pedestal\n- Dungeon Wall Shackles\n- Broken Stone Bridge\n- Jailer's Desk\n- Dunge",
-        "image": "https://tr.rbxcdn.com/180DAY-eb3975e57a4a2f15750bae10d938339f/420/420/Image/Png/noFilter",
+        "image": "img/editions/ClassicDungeonRuinsFull-orange.webp",
         "url": "https://create.roblox.com/store/asset/126585003870159",
         "page": "studded-dungeon-and-ruins-full",
-        "tags": []
+        "tags": [
+            "Stud"
+        ]
     },
     {
         "slug": "ClassicPirateHarborFull",
@@ -706,10 +747,12 @@
         "price": 4.99,
         "count": 100,
         "description": "Classic stud pirate & harbor pack: wooden docks, pier pilings, cannons on carriages, iron anchors, ship wheels, treasure chests, gold piles, wooden crates, palm trees, lighthouses, rowboats, harbor lanterns, mooring bollards, cargo pallets, ship masts.\n\nComplete 100-model collection (combines all 10 Free Starter models + 90 brand-new exclusive models). Built from classic Roblox parts with Stud Materials, zero z-fighting, and ready-to-use welds & collisions.\n\nGreat for: obby, simulator, RPG, tycoon, and classic Roblox games.\n\nList of Items:\n- Wooden Dock Section\n- Pier Piling Cluster\n- Ship Cannon on Carriage\n- Iron Anchor\n- Ship Wheel\n- Treasure Chest\n- Gold Coin Pile\n- Wooden Cargo Crate\n- Palm Tree\n- Rowboat\n- Harbor Lighthouse\n- Harbor Lantern Post\n- Mooring Bollard\n- Cargo Pallet with Sacks\n- Ship Mast with Sails\n- Harbor Supply Barrel\n- Cannonball Stack\n- Pirate Cutlass\n- Brass Spyglass\n- Harbor Bell Frame\n- Gangplank Ramp\n- Jolly Roger Flagpole\n- Harbor Cargo Crane\n- Fishing Net ",
-        "image": "https://tr.rbxcdn.com/180DAY-62e07e3c02f201545b3209b5aabd35b6/420/420/Image/Png/noFilter",
+        "image": "img/editions/ClassicPirateHarborFull-orange.webp",
         "url": "https://create.roblox.com/store/asset/118057228988096",
         "page": "studded-pirate-and-harbor-full",
-        "tags": []
+        "tags": [
+            "Stud"
+        ]
     },
     {
         "slug": "ClassicDesertOasisFull",
@@ -717,10 +760,12 @@
         "price": 4.99,
         "count": 100,
         "description": "Classic stud desert & oasis pack: sandstone pyramids, carved obelisks, ruined sandstone pillars, saguaro & barrel cacti, desert palm trees, nomad tents, clay pottery jars, oasis boulders, sandstone arches, desert campfires, wooden bridges, sand dunes, stone statues.\n\nComplete 100-model paid collection. Built from classic Roblox parts with Stud Materials, zero z-fighting, and ready-to-use welds & collisions.\n\nGreat for: obby, simulator, RPG, tycoon, and classic Roblox games.\n\nList of Items:\n- Oasis Boulder Cluster\n- Sandstone Sphinx Statue\n- Wooden Plank Footbridge\n- Rolling Sand Dune\n- Desert Stone Well\n- Bazaar Market Stall\n- Desert Camel\n- Prickly Pear Cactus\n- Crumbling Sandstone Wall\n- Oasis Lily Pond\n- Sandstone Watchtower\n- Pharaoh Sarcophagus\n- Bleached Cattle Skull\n- Adobe Mudbrick House\n- Wooden Water Trough\n- Desert Scimitar\n- Desert Recurve Bow\n- Flowering Ocotillo Shrub\n- Desert Crossroads Signpost\n- Sandstone Sundial\n- Temple Pylon Gate\n- Joshua Tree\n- Clay Bread Oven\n- Wo",
-        "image": "https://tr.rbxcdn.com/180DAY-2d710aa37c77bbfd459e9814699ae81d/420/420/Image/Png/noFilter",
+        "image": "img/editions/ClassicDesertOasisFull-orange.webp",
         "url": "https://create.roblox.com/store/asset/113798978913812",
         "page": "studded-desert-and-oasis-full",
-        "tags": []
+        "tags": [
+            "Stud"
+        ]
     },
     {
         "slug": "ClassicWinterBiomeFull",
@@ -728,10 +773,12 @@
         "price": 4.99,
         "count": 100,
         "description": "Classic stud winter & snow biome pack: snow-covered pine trees, frozen dead trees, ice spikes, icicle arches, igloos, cozy log cabins, stone chimneys, campfires, wooden sleds, snowmen, ice crystal clusters, frozen boulders, snow-topped fences, winter lanterns.\n\nComplete 100-model paid collection. Built from classic Roblox parts with Stud Materials, zero z-fighting, and ready-to-use welds & collisions.\n\nGreat for: obby, simulator, RPG, tycoon, and classic Roblox games.\n\nList of Items:\n- Tall Snow Spruce\n- Frozen Boulder\n- Icicle Arch\n- Stone Chimney\n- Ice Crystal Cluster\n- Snow Shovel\n- Ice Fishing Hut\n- Firewood Stack\n- Snowy Mailbox\n- Snow Fort Wall\n- Snowy Birch Tree\n- Snowy Park Bench\n- Frozen Stone Well\n- Hot Cocoa Stand\n- Snowy Signpost\n- Ice Axe\n- Wrapped Gift Crate\n- Snowy Berry Bush\n- Snow Covered Log\n- Ski Rack\n- Snowy Rock Cairn\n- Snow Covered Stump\n- Ice Block Pile\n- Hockey Stick\n- Ice Hockey Goal\n- Frozen Water Barrel\n- Candy Cane Post\n- Snowy Fir Sapling\n- Snowy Watchtower",
-        "image": "https://tr.rbxcdn.com/180DAY-d92d0262d142e95b4285b41ebb3fad3d/420/420/Image/Png/noFilter",
+        "image": "img/editions/ClassicWinterBiomeFull-orange.webp",
         "url": "https://create.roblox.com/store/asset/111002036298934",
         "page": "studded-winter-and-snow-full",
-        "tags": []
+        "tags": [
+            "Stud"
+        ]
     },
     {
         "slug": "ClassicObbySimulatorFull",
@@ -739,10 +786,12 @@
         "price": 4.99,
         "count": 100,
         "description": "Classic stud obby & simulator props pack: checkpoint pads, jump pads, speed pads, truss ladders, spinning obstacle bars, finish arches, trophy pedestals, shop booths, upgrade stations, portal frames, reward chests, coin stacks, leaderboards, bounce platforms.\n\nComplete 100-model paid collection. Built from classic Roblox parts with Stud Materials, zero z-fighting, and ready-to-use welds & collisions.\n\nGreat for: obby, simulator, RPG, tycoon, and classic Roblox games.\n\nList of Items:\n- Gold Coin Stack\n- Leaderboard Sign\n- Bounce Platform\n- Upgrade Station\n- Sell Pad\n- Rebirth Altar\n- Truss Tower\n- Lava Kill Brick Strip\n- Gem Mining Node\n- Pet Egg Stand\n- Spawn Location Pad\n- Conveyor Belt Segment\n- Fading Tile Row\n- Wedge Launch Ramp\n- Balance Beam Bridge\n- Wall Hop Pillars\n- VIP Gamepass Gate\n- Tycoon Ore Dropper\n- Teleporter Pad\n- Stage Number Sign\n- Winners Podium\n- Swinging Hammer Obstacle\n- Zipline Tower\n- Daily Reward Kiosk\n- Code Redeem Terminal\n- Spin Wheel Stand\n- Skip Stage Bu",
-        "image": "https://tr.rbxcdn.com/180DAY-1c10b199f15e1aceb33e7172b0b1f7b3/420/420/Image/Png/noFilter",
+        "image": "img/editions/ClassicObbySimulatorFull-orange.webp",
         "url": "https://create.roblox.com/store/asset/93429899125474",
         "page": "studded-obby-and-simulator-full",
-        "tags": []
+        "tags": [
+            "Stud"
+        ]
     },
     {
         "slug": "ClassicForestPackStud",
@@ -750,10 +799,12 @@
         "price": 2.99,
         "count": 8,
         "description": "Classic Forest Pack: old-school blocky trees, plants, rocks and props with real Roblox stud materials.\n\nGreat for: obbies, roleplay, survival, camping, tycoon and classic-style games.\n\nList of Items:\n- Trees (2): Oak Tree, Pine Tree\n- Plants (2): Bush, Flower Patch\n- Rocks (1): Rock Cluster\n- Props (2): Wooden Fence, Wooden Crate\n- Tools (1): Wood Axe\n\nSetup: move the \"Stud Materials (move into MaterialService)\" folder into MaterialService so the studs show.\n\nNative stud surfaces. No setup required.",
-        "image": "https://tr.rbxcdn.com/180DAY-072cdca7c9f11ecc23df5e581e10a74f/420/420/Image/Png/noFilter",
+        "image": "img/editions/ClassicForestPackStud-orange.webp",
         "url": "https://create.roblox.com/store/asset/74773828999943",
         "page": "studded-forest-8-models",
-        "tags": []
+        "tags": [
+            "Stud"
+        ]
     },
     {
         "slug": "100VoxelSpookyNight",
@@ -810,9 +861,9 @@
         "name": "Sky Lobby UI",
         "kind": "ui",
         "count": 9,
-        "price": 9.99,
-        "url": "https://create.roblox.com/store/asset/71468411602162",
-        "image": "img/LobbyUI.jpg",
+        "price": 5.99,
+        "url": "https://create.roblox.com/store/asset/103907300590430",
+        "image": "img/editions/LobbyUI-sky.webp",
         "slides": [
             "img/LobbyUI/01.jpg",
             "img/LobbyUI/02.jpg",
@@ -838,9 +889,9 @@
         "name": "Pirate Punk UI",
         "kind": "ui",
         "count": 8,
-        "price": 9.99,
-        "url": "https://create.roblox.com/store/asset/80411089083657",
-        "image": "img/PiratePunkUI.jpg",
+        "price": 7.99,
+        "url": "https://create.roblox.com/store/asset/79985882364106",
+        "image": "img/editions/PiratePunkUI-sky.webp",
         "slides": [
             "img/PiratePunkUI/01.jpg",
             "img/PiratePunkUI/02.jpg",
@@ -865,9 +916,9 @@
         "name": "Tidal Shop UI Pack - Voxel",
         "kind": "ui",
         "count": 8,
-        "price": 9.99,
-        "url": "https://create.roblox.com/store/asset/77237330727925",
-        "image": "img/TidalShopUI.jpg",
+        "price": 7.99,
+        "url": "https://create.roblox.com/store/asset/94494416970520",
+        "image": "img/editions/TidalShopUI-sky.webp",
         "slides": [
             "img/TidalShopUI/01.jpg",
             "img/TidalShopUI/02.jpg",
@@ -892,9 +943,9 @@
         "name": "Factory Tycoon UI Pack - Sci-Fi",
         "kind": "ui",
         "count": 8,
-        "price": 9.99,
-        "url": "https://create.roblox.com/store/asset/127329642680466",
-        "image": "img/SciFiFactoryTycoon.jpg",
+        "price": 7.99,
+        "url": "https://create.roblox.com/store/asset/75609341373366",
+        "image": "img/editions/SciFiFactoryTycoon-sky.webp",
         "slides": [
             "img/SciFiFactoryTycoon/01.jpg",
             "img/SciFiFactoryTycoon/02.jpg",
@@ -919,9 +970,9 @@
         "name": "KingdomQuest UI Pack - Medieval",
         "kind": "ui",
         "count": 5,
-        "price": 9.99,
-        "url": "https://create.roblox.com/store/asset/138233276888597",
-        "image": "img/MedievalQuestRPG.jpg",
+        "price": 6.99,
+        "url": "https://create.roblox.com/store/asset/106376764503249",
+        "image": "img/editions/MedievalQuestRPG-sky.webp",
         "slides": [
             "img/MedievalQuestRPG/01.jpg",
             "img/MedievalQuestRPG/02.jpg",
@@ -943,9 +994,9 @@
         "name": "Cloud Obby UI Pack - Pastel",
         "kind": "ui",
         "count": 5,
-        "price": 9.99,
-        "url": "https://create.roblox.com/store/asset/91751312606214",
-        "image": "img/PastelCloudObby.jpg",
+        "price": 6.99,
+        "url": "https://create.roblox.com/store/asset/72269839464447",
+        "image": "img/editions/PastelCloudObby-sky.webp",
         "slides": [
             "img/PastelCloudObby/01.jpg",
             "img/PastelCloudObby/02.jpg",
@@ -967,9 +1018,9 @@
         "name": "Night Shift UI Pack - Minimal",
         "kind": "ui",
         "count": 4,
-        "price": 9.99,
-        "url": "https://create.roblox.com/store/asset/101938950501097",
-        "image": "img/NightShiftHorror.jpg",
+        "price": 5.99,
+        "url": "https://create.roblox.com/store/asset/82633674037650",
+        "image": "img/editions/NightShiftHorror-sky.webp",
         "slides": [
             "img/NightShiftHorror/01.jpg",
             "img/NightShiftHorror/02.jpg",
@@ -990,9 +1041,9 @@
         "name": "Candy Simulator UI Pack - Stud",
         "kind": "ui",
         "count": 5,
-        "price": 9.99,
-        "url": "https://create.roblox.com/store/asset/124360314166176",
-        "image": "img/CandyStudSim.jpg",
+        "price": 6.99,
+        "url": "https://create.roblox.com/store/asset/73645805004722",
+        "image": "img/editions/CandyStudSim-sky.webp",
         "slides": [
             "img/CandyStudSim/01.jpg",
             "img/CandyStudSim/02.jpg",
@@ -1014,9 +1065,9 @@
         "name": "Burger Tycoon UI Pack - Cartoon",
         "kind": "ui",
         "count": 4,
-        "price": 9.99,
-        "url": "https://create.roblox.com/store/asset/108192637698011",
-        "image": "img/BurgerCartoonTycoon.jpg",
+        "price": 5.99,
+        "url": "https://create.roblox.com/store/asset/128291160244641",
+        "image": "img/editions/BurgerCartoonTycoon-sky.webp",
         "slides": [
             "img/BurgerCartoonTycoon/01.jpg",
             "img/BurgerCartoonTycoon/02.jpg",
@@ -1037,9 +1088,9 @@
         "name": "Crystal Sim UI Pack - Fantasy",
         "kind": "ui",
         "count": 8,
-        "price": 9.99,
-        "url": "https://create.roblox.com/store/asset/105463170292615",
-        "image": "img/ArcaneCrystalSim.jpg",
+        "price": 7.99,
+        "url": "https://create.roblox.com/store/asset/101237811038419",
+        "image": "img/editions/ArcaneCrystalSim-sky.webp",
         "slides": [
             "img/ArcaneCrystalSim/01.jpg",
             "img/ArcaneCrystalSim/02.jpg",
@@ -1064,9 +1115,9 @@
         "name": "Street Racing UI Pack - Neon",
         "kind": "ui",
         "count": 3,
-        "price": 9.99,
-        "url": "https://create.roblox.com/store/asset/90018271962359",
-        "image": "img/NeonStreetRacer.jpg",
+        "price": 5.99,
+        "url": "https://create.roblox.com/store/asset/108098016628180",
+        "image": "img/editions/NeonStreetRacer-sky.webp",
         "slides": [
             "img/NeonStreetRacer/01.jpg",
             "img/NeonStreetRacer/02.jpg",
@@ -1086,9 +1137,9 @@
         "name": "Battle Royale UI Pack - Flat",
         "kind": "ui",
         "count": 10,
-        "price": 9.99,
-        "url": "https://create.roblox.com/store/asset/77541823379605",
-        "image": "img/SurvivalRoyaleUI.jpg",
+        "price": 8.99,
+        "url": "https://create.roblox.com/store/asset/118952670477299",
+        "image": "img/editions/SurvivalRoyaleUI-sky.webp",
         "slides": [
             "img/SurvivalRoyaleUI/01.jpg",
             "img/SurvivalRoyaleUI/02.jpg",

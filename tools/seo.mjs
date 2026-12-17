@@ -1,6 +1,6 @@
 // node tools/seo.mjs  (no dependencies). Writes every shop page from shop/packs.json, which the panel edits, with the
 // same renderer the browser uses (shop/app/views.mjs):
-//  - /shop/ (the storefront), /shop/models/, /shop/search/, /shop/plugins/ and one page per style or theme
+//  - /shop/ (the storefront), /shop/models/, /shop/search/ and one page per style or theme
 //    (/shop/stud/, /shop/ui/, ...) for what people search
 //  - every pack's own page /shop/<page>/ (search title, short description, Product data, link previews) and its
 //    roblox/ and discord/ click-through pages, which count the click and then forward
@@ -9,6 +9,7 @@
 // CSS and JS get a version from their contents, so a change to them reaches every visitor at once.
 // .github/workflows/seo.yml runs this on every push to main that touches the shop and commits what changed.
 import fs from 'node:fs';
+import {fileURLToPath} from 'node:url';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import {execFileSync} from 'node:child_process';
@@ -17,7 +18,7 @@ import * as V from '../shop/app/views.mjs';
 export {metaDescription, clip} from '../shop/app/views.mjs';
 
 const SITE = V.SITE;
-let ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+let ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const APP = ['shop/app/views.mjs', 'shop/app/app.mjs', 'shop/app/shop.css'];
 
 function read(rel) { return fs.readFileSync(path.join(ROOT, rel), 'utf8'); }
@@ -79,7 +80,6 @@ export function build(root = ROOT) {
   const page = (rel, route) => write(rel, V.documentHtml(V.render(route, m), m, {version: v}), changed);
 
   page('shop/index.html', {kind: 'home'});
-  page('shop/plugins/index.html', {kind: 'plugins'});
   for (const id of ['models', 'search', ...m.collections.map((c) => c.slug)]) page(`shop/${id}/index.html`, {kind: 'catalog', id});
   for (const p of m.live) {
     page(`shop/${p.page}/index.html`, {kind: 'pack', pack: p});
@@ -95,7 +95,7 @@ export function build(root = ROOT) {
   return {changed, pages: pages.map((p) => p.url), collections: m.collections.map((c) => ({slug: c.slug, packs: c.packs.length})), version: v};
 }
 
-if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) {
+if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url))) {
   const r = build();
   console.log(`collections: ${r.collections.map((c) => `${c.slug} (${c.packs})`).join(', ')}`);
   console.log(`sitemap: ${r.pages.length} pages`);
