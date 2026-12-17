@@ -63,50 +63,6 @@
         "page": "combat-particle-vfx-pack"
     },
     {
-        "slug": "GingerbreadCandyPack",
-        "name": "Gingerbread Candy Pack",
-        "tags": [],
-        "price": 3.99,
-        "count": 6,
-        "description": "Six stylized gingerbread and candy props for Christmas, winter, obby, tycoon and roleplay games. Chunky shapes, bright icing colors and clean edges that read well from far away.\n\nGreat for: Christmas games, obbies, tycoons, roleplay towns, winter maps and candy-themed simulators.\n\nList of Items:\n- Characters: 1 gingerbread man\n- Buildings: 1 gingerbread house\n- Decor: 1 candy cane, 1 gingerbread tree, 1 cookie stack\n- Treats: 1 lollipop set (3 lollipops)",
-        "image": "https://tr.rbxcdn.com/180DAY-8b43f7ea2edf4163988c1dbede890c25/420/420/Image/Png/noFilter",
-        "url": "https://create.roblox.com/store/asset/88981024479217",
-        "page": "gingerbread-candy-pack"
-    },
-    {
-        "slug": "MedievalSwordPack",
-        "name": "Medieval Sword Pack",
-        "tags": [],
-        "price": 3.99,
-        "count": 10,
-        "description": "Ten stylized medieval swords in one pack, from knightly longswords to a jeweled rapier and a battle cleaver. Each sword has a chunky guard, a shaped pommel and a simple grip, ready to drop into any game.\n\nGreat for: fantasy RPGs, medieval battle games, obby weapon shops, tycoon loadouts and roleplay games.\n\nList of Items:\n- Swords: 10 (Knight Longsword, Royal Broadsword, Viking Sword, Elven Blade, Crusader Sword, Bronze Gladius, Dark Knight Blade, Jeweled Rapier, Battle Cleaver, Ceremonial Sword)\n- Materials: 9 colors across steel, brass, bronze, wood and leather",
-        "image": "https://tr.rbxcdn.com/180DAY-d0f6ce9b51b0dd46368637bfe4d883a1/420/420/Image/Png/noFilter",
-        "url": "https://create.roblox.com/store/asset/127426867627291",
-        "page": "medieval-sword-pack"
-    },
-    {
-        "slug": "PirateTreasureKit",
-        "name": "Pirate Treasure Kit - Stylized",
-        "tags": [],
-        "price": 2.99,
-        "count": 4,
-        "description": "A stylized pirate treasure kit for adventure, sea and treasure hunt games. Chests, gold coins, gems, barrels and cannon props in bright, clean shapes that read well from far away.\n\nGreat for: pirate and sea games, treasure hunts, obbies, tycoon and simulator games, and roleplay maps.\n\nList of Items:\n- Chests (3): open treasure chest, locked chest, small loot chest\n- Coins and Gems (4): gold coin stack, coin pile, blue gem, red gem\n- Props (3): wooden barrel, cannon, anchor\n- Decor (2): palm tree, treasure map scroll",
-        "image": "https://tr.rbxcdn.com/180DAY-092efb641435b3c8199dc61511a137bc/420/420/Image/Png/noFilter",
-        "url": "https://create.roblox.com/store/asset/87899862165453",
-        "page": "pirate-treasure-kit-stylized"
-    },
-    {
-        "slug": "MedievalLantern",
-        "name": "Medieval Lantern - Stylized",
-        "tags": [],
-        "price": 2.99,
-        "count": 1,
-        "description": "Hand-painted stylized medieval lantern prop built to Roblox game-ready specs: all-quad watertight topology (0 tris, 0 ngons), smooth fenced bevel shading, and a seamless 1024x1024 stylized color texture embedded directly in the GLB for instant one-click Rustudio import.\n\nGreat for: RPG, medieval, fantasy, dungeon, survival, horror, lobby and adventure games.\n\nList of Items:\n- Props (1): Stylized Medieval Lantern with forged iron cage, smooth domed roof, brass collar & hanging ring, and warm glowing amber glass\n\nStats: 1298 quads (2596 Roblox tris), 0 non-manifold edges, 0 UV overlaps.",
-        "image": "https://tr.rbxcdn.com/180DAY-0d2cf5b53c3c696811a7274cc00de965/420/420/Image/Png/noFilter",
-        "url": "https://create.roblox.com/store/asset/103925953433501",
-        "page": "medieval-lantern-stylized"
-    },
-    {
         "slug": "GoldRushTycoon",
         "name": "Gold Rush UI Pack - Frontier",
         "kind": "ui",
@@ -590,7 +546,7 @@
     },
     {
         "slug": "ClassicForestFoliageFree",
-        "name": "Studded Forest & Foliage Pack (Free Starter) - Stu",
+        "name": "Free Studded Forest",
         "price": 0,
         "count": 10,
         "description": "Classic forest models in old-school Roblox style: chunky blocks with studded surfaces and classic colours. A free starter set of trees, stumps, bushes and mossy rocks for your retro map.\n\nGreat for: classic obbies, retro roleplay maps, adventure and survival games, hangouts and showcases.\n\nList of Items:\n- Trees (5): Oak Tree, Pine Tree, Birch Tree, Autumn Tree, Dead Tree\n- Stumps & Logs (2): Mossy Stump, Fallen Log\n- Bushes & Plants (2): Berry Bush, Mushroom Patch\n- Rocks (1): Mossy Forest Rock\n\nSetup: move the \"Stud Materials (move into MaterialService)\" folder into MaterialService so the studs show.",
@@ -700,7 +656,7 @@
     },
     {
         "slug": "ClassicForestFoliageFull",
-        "name": "Studded Forest (100 Models)",
+        "name": "Studded Forest",
         "price": 4.99,
         "count": 100,
         "description": "Classic stud trees & foliage pack with tons of diversity: oaks, pines, birches, willows, palms, autumn trees, dead trees, mossy stumps, fallen logs, bushes, ferns, wildflower patches, mushrooms, vines, hedges, berry shrubs, bamboo stalks, clover patches, forest rocks with moss.\n\nComplete 100-model paid collection. Built from classic Roblox parts with native stud surfaces, zero z-fighting, and ready-to-use welds & collisions.\n\nGreat for: obby, simulator, RPG, tycoon, and classic Roblox games.\n\nList of Items:\n- Weeping Willow\n- Palm Tree\n- Bamboo Cluster\n- Fern Clump\n- Wildflower Patch\n- Hedge Wall\n- Clover Patch\n- Vine Arch\n- Giant Toadstool\n- Tall Spruce\n- Cherry Blossom Tree\n- Apple Tree\n- Young Sapling\n- Hollow Tree Trunk\n- Tall Grass Tuft\n- Rose Bush\n- Cattail Reeds\n- Mossy Stepping Stones\n- Boxwood Topiary\n- Cypress Tree\n- Red Maple Tree\n- Snowy Fir Tree\n- Savanna Acacia Tree\n- Sunflower Cluster\n- Lily Pad Pond\n- Bramble Thicket\n- Tulip Garden Bed\n- Firewood Log Pile\n- Ivy Ruin Pil",
@@ -777,7 +733,7 @@
     },
     {
         "slug": "ClassicForestPackStud",
-        "name": "Studded Forest (8 Models)",
+        "name": "Studded Forest",
         "price": 2.99,
         "count": 8,
         "description": "Classic Forest Pack: old-school blocky trees, plants, rocks and props with real Roblox stud materials.\n\nGreat for: obbies, roleplay, survival, camping, tycoon and classic-style games.\n\nList of Items:\n- Trees (2): Oak Tree, Pine Tree\n- Plants (2): Bush, Flower Patch\n- Rocks (1): Rock Cluster\n- Props (2): Wooden Fence, Wooden Crate\n- Tools (1): Wood Axe\n\nSetup: move the \"Stud Materials (move into MaterialService)\" folder into MaterialService so the studs show.\n\nNative stud surfaces. No setup required.",
